@@ -1,0 +1,35 @@
+{
+  "name": "vn-open-world",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Việt Nam Open World — game thế giới mở trên web (Babylon.js 9, WebGPU + fallback WebGL2), nhiều chapter trên bản đồ TP.HCM",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*",
+    "chapters/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @vn/web",
+    "build": "npm run typecheck && npm run build -w @vn/web",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "setup:decoders": "node tools/fetch-babylon-decoders.mjs",
+    "verify:models": "node tools/models-manifest.mjs --verify"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@types/node": "24.19.2",
+    "draco3dgltf": "1.5.9",
+    "meshoptimizer": "1.3.0",
+    "playwright-core": "1.64.1",
+    "sharp": "0.35.6",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "@vn/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5190 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5191"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.38.0",
+    "@babylonjs/loaders": "9.38.0",
+    "@vn/camera": "*",
+    "@vn/chapter-free-roam": "*",
+    "@vn/chapter-sdk": "*",
+    "@vn/character": "*",
+    "@vn/district-q4": "*",
+    "@vn/engine": "*",
+    "@vn/input": "*",
+    "@vn/npc": "*",
+    "@vn/render": "*",
+    "@vn/shared": "*",
+    "@vn/traffic": "*",
+    "@vn/world": "*",
+    "@vnhcm/authority": "file:../../vendor/vnhcm/vnhcm-authority-0.4.0.tgz",
+    "@vnhcm/core": "file:../../vendor/vnhcm/vnhcm-core-0.4.0.tgz",
+    "@vnhcm/formats": "file:../../vendor/vnhcm/vnhcm-formats-0.4.0.tgz",
+    "@vnhcm/map-react": "file:../../vendor/vnhcm/vnhcm-map-react-0.4.0.tgz",
+    "@vnhcm/map2d": "file:../../vendor/vnhcm/vnhcm-map2d-0.4.0.tgz",
+    "@vnhcm/places": "file:../../vendor/vnhcm/vnhcm-places-0.4.0.tgz",
+    "@vnhcm/routing": "file:../../vendor/vnhcm/vnhcm-routing-0.4.0.tgz",
+    "@vnhcm/venues": "file:../../vendor/vnhcm/vnhcm-venues-0.4.0.tgz",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "@webgpu/types": "0.1.74",
+    "vite": "8.4.0"
+  }
+}

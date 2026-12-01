@@ -1,0 +1,17 @@
+/** Shared visual identity for the title, campaign, loading, HUD and map controls. */
+:root {
+  --game-bg:#160b1e;
+  --game-surface:#25172c;
+  --game-panel:#17101ff5;
+  --game-cream:#fff2d3;
+  --game-gold:#f6cf8c;
+  --game-muted:#cbb8c3;
+  --game-wine:#892d4b;
+  --game-wine-bright:#ac2d50;
+  --game-line:#f6cf8c38;
+  --game-focus:#fff0c5;
+  --game-button-edge:linear-gradient(135deg,#fff1c3,#edb474 50%,#ffdaa0);
+  --game-button-fill:linear-gradient(110deg,#59152ce6,#ac2d50f0 48%,#54223ce6);
+  --game-progress:linear-gradient(90deg,#b83b62,#f6cf8c);
+  --game-key-line:#ddc9c564;
+}

@@ -1,0 +1,1149 @@
+{
+ "version": 1,
+ "vehicles": [
+  {
+   "id": "generic-sedan-1990",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-1990.glb",
+   "lod1": "vehicles/generic-sedan-1990.lod1.glb",
+   "size": [
+    2.094,
+    1.426,
+    5.166
+   ],
+   "tris": 19778,
+   "lod1Tris": 4498,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-1990.glb"
+  },
+  {
+   "id": "generic-sedan-1991",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-1991.glb",
+   "lod1": "vehicles/generic-sedan-1991.lod1.glb",
+   "size": [
+    1.808,
+    1.258,
+    3.983
+   ],
+   "tris": 14488,
+   "lod1Tris": 4092,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-1991.glb"
+  },
+  {
+   "id": "generic-sedan-1994",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-1994.glb",
+   "lod1": "vehicles/generic-sedan-1994.lod1.glb",
+   "size": [
+    1.804,
+    1.417,
+    4.539
+   ],
+   "tris": 15054,
+   "lod1Tris": 4574,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-1994.glb"
+  },
+  {
+   "id": "generic-sedan-1995",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-1995.glb",
+   "lod1": "vehicles/generic-sedan-1995.lod1.glb",
+   "size": [
+    1.821,
+    1.314,
+    4.22
+   ],
+   "tris": 12269,
+   "lod1Tris": 4017,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-1995.glb"
+  },
+  {
+   "id": "generic-sedan-1998",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-1998.glb",
+   "lod1": "vehicles/generic-sedan-1998.lod1.glb",
+   "size": [
+    2.09,
+    1.422,
+    5.03
+   ],
+   "tris": 21809,
+   "lod1Tris": 4057,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-1998.glb"
+  },
+  {
+   "id": "generic-sedan-1999",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-1999.glb",
+   "lod1": "vehicles/generic-sedan-1999.lod1.glb",
+   "size": [
+    1.867,
+    1.357,
+    4.421
+   ],
+   "tris": 18965,
+   "lod1Tris": 4191,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-1999.glb"
+  },
+  {
+   "id": "generic-sedan-2003",
+   "cls": "car",
+   "file": "vehicles/generic-sedan-2003.glb",
+   "lod1": "vehicles/generic-sedan-2003.lod1.glb",
+   "size": [
+    1.897,
+    1.315,
+    4.443
+   ],
+   "tris": 19923,
+   "lod1Tris": 4218,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-sedan-2003.glb"
+  },
+  {
+   "id": "generic-hatchback-2007",
+   "cls": "car",
+   "file": "vehicles/generic-hatchback-2007.glb",
+   "lod1": "vehicles/generic-hatchback-2007.lod1.glb",
+   "size": [
+    1.784,
+    1.38,
+    4.326
+   ],
+   "tris": 17247,
+   "lod1Tris": 3998,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-hatchback-2007.glb"
+  },
+  {
+   "id": "generic-hatchback-2011",
+   "cls": "car",
+   "file": "vehicles/generic-hatchback-2011.glb",
+   "lod1": "vehicles/generic-hatchback-2011.lod1.glb",
+   "size": [
+    1.826,
+    1.445,
+    3.843
+   ],
+   "tris": 19060,
+   "lod1Tris": 4287,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-generic-hatchback-2011.glb"
+  },
+  {
+   "id": "toyota-corolla-2014",
+   "cls": "car",
+   "file": "vehicles/toyota-corolla-2014.glb",
+   "lod1": "vehicles/toyota-corolla-2014.lod1.glb",
+   "size": [
+    2.16,
+    1.465,
+    4.607
+   ],
+   "tris": 44676,
+   "lod1Tris": 4947,
+   "prims": 4,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-toyota-corolla-2014.glb"
+  },
+  {
+   "id": "tesla-model3-2017",
+   "cls": "car",
+   "file": "vehicles/tesla-model3-2017.glb",
+   "lod1": "vehicles/tesla-model3-2017.lod1.glb",
+   "size": [
+    2.096,
+    1.455,
+    4.692
+   ],
+   "tris": 44996,
+   "lod1Tris": 5861,
+   "prims": 4,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-tesla-model3-2017.glb"
+  },
+  {
+   "id": "honda-prelude-1983",
+   "cls": "car",
+   "file": "vehicles/honda-prelude-1983.glb",
+   "lod1": "vehicles/honda-prelude-1983.lod1.glb",
+   "size": [
+    1.877,
+    1.266,
+    4.323
+   ],
+   "tris": 34996,
+   "lod1Tris": 7068,
+   "prims": 4,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-honda-prelude-1983.glb"
+  },
+  {
+   "id": "audi-tt-2014-roadster",
+   "cls": "car",
+   "file": "vehicles/audi-tt-2014-roadster.glb",
+   "lod1": "vehicles/audi-tt-2014-roadster.lod1.glb",
+   "size": [
+    1.983,
+    1.328,
+    4.178
+   ],
+   "tris": 32677,
+   "lod1Tris": 3977,
+   "prims": 6,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-audi-tt-2014-roadster.glb"
+  },
+  {
+   "id": "nissan-350z-2003",
+   "cls": "car",
+   "file": "vehicles/nissan-350z-2003.glb",
+   "lod1": "vehicles/nissan-350z-2003.lod1.glb",
+   "size": [
+    1.978,
+    1.375,
+    4.35
+   ],
+   "tris": 29398,
+   "lod1Tris": 5241,
+   "prims": 4,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-nissan-350z-2003.glb"
+  },
+  {
+   "id": "nissan-skyline-gtr-1989",
+   "cls": "car",
+   "file": "vehicles/nissan-skyline-gtr-1989.glb",
+   "lod1": "vehicles/nissan-skyline-gtr-1989.lod1.glb",
+   "size": [
+    1.868,
+    1.329,
+    4.525
+   ],
+   "tris": 27962,
+   "lod1Tris": 7138,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-nissan-skyline-gtr-1989.glb"
+  },
+  {
+   "id": "mercedes-sl65amg-2008-black",
+   "cls": "car",
+   "file": "vehicles/mercedes-sl65amg-2008-black.glb",
+   "lod1": "vehicles/mercedes-sl65amg-2008-black.lod1.glb",
+   "size": [
+    2.091,
+    1.293,
+    4.644
+   ],
+   "tris": 18410,
+   "lod1Tris": 4979,
+   "prims": 2,
+   "weight": 0.55,
+   "source": "sim-sim-models-pack2-mercedes-sl65amg-2008-black.glb"
+  },
+  {
+   "id": "audi-q7-2015",
+   "cls": "suv",
+   "file": "vehicles/audi-q7-2015.glb",
+   "lod1": "vehicles/audi-q7-2015.lod1.glb",
+   "size": [
+    2.243,
+    1.748,
+    5.038
+   ],
+   "tris": 39883,
+   "lod1Tris": 6358,
+   "prims": 8,
+   "weight": 0.15,
+   "source": "sim-sim-models-pack2-audi-q7-2015.glb"
+  },
+  {
+   "id": "bmw-x4-2014",
+   "cls": "suv",
+   "file": "vehicles/bmw-x4-2014.glb",
+   "lod1": "vehicles/bmw-x4-2014.lod1.glb",
+   "size": [
+    2.091,
+    1.645,
+    4.749
+   ],
+   "tris": 45017,
+   "lod1Tris": 13094,
+   "prims": 4,
+   "weight": 0.15,
+   "source": "sim-sim-models-pack2-bmw-x4-2014.glb"
+  },
+  {
+   "id": "dacia-duster-2010",
+   "cls": "suv",
+   "file": "vehicles/dacia-duster-2010.glb",
+   "lod1": "vehicles/dacia-duster-2010.lod1.glb",
+   "size": [
+    2.002,
+    1.682,
+    4.327
+   ],
+   "tris": 38994,
+   "lod1Tris": 7866,
+   "prims": 7,
+   "weight": 0.15,
+   "source": "sim-sim-models-pack2-dacia-duster-2010.glb"
+  },
+  {
+   "id": "mercedes-g-class-2008",
+   "cls": "suv",
+   "file": "vehicles/mercedes-g-class-2008.glb",
+   "lod1": "vehicles/mercedes-g-class-2008.lod1.glb",
+   "size": [
+    1.989,
+    1.949,
+    4.703
+   ],
+   "tris": 15946,
+   "lod1Tris": 6513,
+   "prims": 4,
+   "weight": 0.15,
+   "source": "sim-sim-models-pack2-mercedes-g-class-2008.glb"
+  },
+  {
+   "id": "generic-suv-1965",
+   "cls": "suv",
+   "file": "vehicles/generic-suv-1965.glb",
+   "lod1": "vehicles/generic-suv-1965.lod1.glb",
+   "size": [
+    1.725,
+    1.718,
+    3.982
+   ],
+   "tris": 26544,
+   "lod1Tris": 7133,
+   "prims": 2,
+   "weight": 0.15,
+   "source": "sim-sim-models-pack2-generic-suv-1965.glb"
+  },
+  {
+   "id": "toyota-avanza",
+   "cls": "suv",
+   "file": "vehicles/toyota-avanza.glb",
+   "lod1": "vehicles/toyota-avanza.lod1.glb",
+   "size": [
+    1.978,
+    1.747,
+    4.17
+   ],
+   "tris": 44961,
+   "lod1Tris": 11262,
+   "prims": 2,
+   "weight": 0.15,
+   "source": "sim-sim-models-pack1-id-toyota-avanza.glb"
+  },
+  {
+   "id": "fiat-ducato-2014",
+   "cls": "van",
+   "file": "vehicles/fiat-ducato-2014.glb",
+   "lod1": "vehicles/fiat-ducato-2014.lod1.glb",
+   "size": [
+    2.508,
+    2.245,
+    5
+   ],
+   "tris": 35842,
+   "lod1Tris": 5353,
+   "prims": 9,
+   "weight": 0.1,
+   "source": "sim-sim-models-pack2-fiat-ducato-2014.glb"
+  },
+  {
+   "id": "mercedes-sprinter-2006",
+   "cls": "van",
+   "file": "vehicles/mercedes-sprinter-2006.glb",
+   "lod1": "vehicles/mercedes-sprinter-2006.lod1.glb",
+   "size": [
+    2.386,
+    2.593,
+    6.079
+   ],
+   "tris": 38273,
+   "lod1Tris": 4408,
+   "prims": 2,
+   "weight": 0.1,
+   "source": "sim-sim-models-pack2-mercedes-sprinter-2006.glb"
+  },
+  {
+   "id": "generic-van-1992",
+   "cls": "van",
+   "file": "vehicles/generic-van-1992.glb",
+   "lod1": "vehicles/generic-van-1992.lod1.glb",
+   "size": [
+    2.349,
+    1.919,
+    4.931
+   ],
+   "tris": 23463,
+   "lod1Tris": 4010,
+   "prims": 4,
+   "weight": 0.1,
+   "source": "sim-sim-models-pack2-generic-van-1992.glb"
+  },
+  {
+   "id": "angkot-dki",
+   "cls": "minibus",
+   "file": "vehicles/angkot-dki.glb",
+   "lod1": "vehicles/angkot-dki.lod1.glb",
+   "size": [
+    2.018,
+    2.116,
+    4.277
+   ],
+   "tris": 35015,
+   "lod1Tris": 34460,
+   "prims": 14,
+   "weight": 0.06,
+   "source": "sim-sim-models-pack1-id-angkot-dki.glb"
+  },
+  {
+   "id": "bus-ecolin",
+   "cls": "bus",
+   "file": "vehicles/bus-ecolin.glb",
+   "lod1": "vehicles/bus-ecolin.lod1.glb",
+   "size": [
+    2.881,
+    3.587,
+    12.217
+   ],
+   "tris": 59996,
+   "lod1Tris": 12801,
+   "prims": 4,
+   "weight": 0.06,
+   "source": "sim-sim-models-pack1-id-bus-ecolin.glb"
+  },
+  {
+   "id": "jetbus",
+   "cls": "bus",
+   "file": "vehicles/jetbus.glb",
+   "lod1": "vehicles/jetbus.lod1.glb",
+   "size": [
+    2.961,
+    3.889,
+    13.286
+   ],
+   "tris": 59994,
+   "lod1Tris": 10002,
+   "prims": 7,
+   "weight": 0.06,
+   "source": "sim-sim-models-pack1-id-jetbus.glb"
+  },
+  {
+   "id": "ambulans",
+   "cls": "ambulance",
+   "file": "vehicles/ambulans.glb",
+   "lod1": "vehicles/ambulans.lod1.glb",
+   "size": [
+    2.68,
+    3.001,
+    6.57
+   ],
+   "tris": 22681,
+   "lod1Tris": 7156,
+   "prims": 11,
+   "weight": 0.03,
+   "source": "sim-sim-models-pack1-id-ambulans.glb"
+  },
+  {
+   "id": "axis-2018-ford-f-150-raptor",
+   "cls": "truck",
+   "file": "vehicles/axis-2018-ford-f-150-raptor.glb",
+   "lod1": "vehicles/axis-2018-ford-f-150-raptor.lod1.glb",
+   "size": [
+    2.523,
+    1.994,
+    5.711
+   ],
+   "tris": 44994,
+   "lod1Tris": 10600,
+   "prims": 9,
+   "weight": 0.05,
+   "source": "axis-2018-ford-f-150-raptor.glb"
+  },
+  {
+   "id": "auto-bmw-m3-e30",
+   "cls": "car",
+   "file": "vehicles/auto-bmw-m3-e30.glb",
+   "lod1": "vehicles/auto-bmw-m3-e30.lod1.glb",
+   "size": [
+    1.87,
+    1.352,
+    4.362
+   ],
+   "tris": 44991,
+   "lod1Tris": 12285,
+   "prims": 10,
+   "weight": 0.55,
+   "source": "auto-bmw-m3-e30.glb"
+  },
+  {
+   "id": "axis-mazda-rx-7-car",
+   "cls": "car",
+   "file": "vehicles/axis-mazda-rx-7-car.glb",
+   "lod1": "vehicles/axis-mazda-rx-7-car.lod1.glb",
+   "size": [
+    2.204,
+    1.509,
+    5.101
+   ],
+   "tris": 37112,
+   "lod1Tris": 4094,
+   "prims": 10,
+   "weight": 0.55,
+   "source": "axis-mazda-rx-7-car.glb"
+  }
+ ],
+ "scooters": [
+  {
+   "id": "scooter-vario-h0",
+   "file": "vehicles/scooter-vario-h0.glb",
+   "size": [
+    0.674,
+    1.401,
+    2.088
+   ],
+   "tris": 1354,
+   "source": "sim-sim-models-pack1-id-honda-vario.glb",
+   "hue": 0
+  },
+  {
+   "id": "scooter-vario-h140",
+   "file": "vehicles/scooter-vario-h140.glb",
+   "size": [
+    0.674,
+    1.401,
+    2.088
+   ],
+   "tris": 1354,
+   "source": "sim-sim-models-pack1-id-honda-vario.glb",
+   "hue": 140
+  },
+  {
+   "id": "scooter-vario-h215",
+   "file": "vehicles/scooter-vario-h215.glb",
+   "size": [
+    0.674,
+    1.401,
+    2.088
+   ],
+   "tris": 1354,
+   "source": "sim-sim-models-pack1-id-honda-vario.glb",
+   "hue": 215
+  },
+  {
+   "id": "scooter-vario-h330",
+   "file": "vehicles/scooter-vario-h330.glb",
+   "size": [
+    0.674,
+    1.401,
+    2.088
+   ],
+   "tris": 1354,
+   "source": "sim-sim-models-pack1-id-honda-vario.glb",
+   "hue": 330
+  }
+ ],
+ "humans": [
+  {
+   "id": "chef-female-01",
+   "file": "humans/chef-female-01.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Chef",
+   "tris": 3728,
+   "joints": 80
+  },
+  {
+   "id": "delivery-male-01",
+   "file": "humans/delivery-male-01.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Delivery",
+   "tris": 3400,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-01",
+   "file": "humans/female-adult-01.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4364,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-02",
+   "file": "humans/female-adult-02.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4469,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-03",
+   "file": "humans/female-adult-03.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4610,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-04",
+   "file": "humans/female-adult-04.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4868,
+   "joints": 81
+  },
+  {
+   "id": "female-adult-05",
+   "file": "humans/female-adult-05.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4293,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-06",
+   "file": "humans/female-adult-06.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 3506,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-07",
+   "file": "humans/female-adult-07.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4316,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-08",
+   "file": "humans/female-adult-08.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4138,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-09",
+   "file": "humans/female-adult-09.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4639,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-10",
+   "file": "humans/female-adult-10.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 3255,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-11",
+   "file": "humans/female-adult-11.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4447,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-12",
+   "file": "humans/female-adult-12.glb",
+   "gender": "Nữ",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4390,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-13",
+   "file": "humans/female-adult-13.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4455,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-14",
+   "file": "humans/female-adult-14.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4397,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-15",
+   "file": "humans/female-adult-15.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4909,
+   "joints": 80
+  },
+  {
+   "id": "female-adult-16",
+   "file": "humans/female-adult-16.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 2172,
+   "joints": 53
+  },
+  {
+   "id": "female-adult-17",
+   "file": "humans/female-adult-17.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 4396,
+   "joints": 80
+  },
+  {
+   "id": "female-child-01",
+   "file": "humans/female-child-01.glb",
+   "gender": "Nữ",
+   "age": "Trẻ em",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 3550,
+   "joints": 80
+  },
+  {
+   "id": "female-child-02",
+   "file": "humans/female-child-02.glb",
+   "gender": "Nữ",
+   "age": "Trẻ em",
+   "region": "Đa quốc gia",
+   "outfit": "Female",
+   "tris": 3433,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-01",
+   "file": "humans/male-adult-01.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3789,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-02",
+   "file": "humans/male-adult-02.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3764,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-03",
+   "file": "humans/male-adult-03.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3665,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-04",
+   "file": "humans/male-adult-04.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 4423,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-05",
+   "file": "humans/male-adult-05.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 4009,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-06",
+   "file": "humans/male-adult-06.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3753,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-07",
+   "file": "humans/male-adult-07.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3856,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-08",
+   "file": "humans/male-adult-08.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3768,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-09",
+   "file": "humans/male-adult-09.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3709,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-10",
+   "file": "humans/male-adult-10.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3404,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-11",
+   "file": "humans/male-adult-11.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3366,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-12",
+   "file": "humans/male-adult-12.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3359,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-13",
+   "file": "humans/male-adult-13.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3354,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-14",
+   "file": "humans/male-adult-14.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3420,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-15",
+   "file": "humans/male-adult-15.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3644,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-16",
+   "file": "humans/male-adult-16.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3530,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-17",
+   "file": "humans/male-adult-17.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3542,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-18",
+   "file": "humans/male-adult-18.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3217,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-19",
+   "file": "humans/male-adult-19.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3361,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-20",
+   "file": "humans/male-adult-20.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3557,
+   "joints": 80
+  },
+  {
+   "id": "male-adult-21",
+   "file": "humans/male-adult-21.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3337,
+   "joints": 80
+  },
+  {
+   "id": "male-child-01",
+   "file": "humans/male-child-01.glb",
+   "gender": "Nam",
+   "age": "Trẻ em",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3328,
+   "joints": 80
+  },
+  {
+   "id": "male-child-02",
+   "file": "humans/male-child-02.glb",
+   "gender": "Nam",
+   "age": "Trẻ em",
+   "region": "Đa quốc gia",
+   "outfit": "Male",
+   "tris": 3654,
+   "joints": 80
+  },
+  {
+   "id": "medical-female-01",
+   "file": "humans/medical-female-01.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 4160,
+   "joints": 80
+  },
+  {
+   "id": "medical-female-02",
+   "file": "humans/medical-female-02.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 4628,
+   "joints": 80
+  },
+  {
+   "id": "medical-female-03",
+   "file": "humans/medical-female-03.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 3894,
+   "joints": 80
+  },
+  {
+   "id": "medical-male-01",
+   "file": "humans/medical-male-01.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 3891,
+   "joints": 80
+  },
+  {
+   "id": "medical-male-02",
+   "file": "humans/medical-male-02.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 3783,
+   "joints": 80
+  },
+  {
+   "id": "medical-male-03",
+   "file": "humans/medical-male-03.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 4061,
+   "joints": 80
+  },
+  {
+   "id": "medical-male-04",
+   "file": "humans/medical-male-04.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 4119,
+   "joints": 80
+  },
+  {
+   "id": "medical-male-05",
+   "file": "humans/medical-male-05.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Medical",
+   "tris": 4575,
+   "joints": 80
+  },
+  {
+   "id": "police-female-01",
+   "file": "humans/police-female-01.glb",
+   "gender": "Nữ",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Police",
+   "tris": 6761,
+   "joints": 64
+  },
+  {
+   "id": "police-male-01",
+   "file": "humans/police-male-01.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Police",
+   "tris": 4338,
+   "joints": 80
+  },
+  {
+   "id": "police-male-02",
+   "file": "humans/police-male-02.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Police",
+   "tris": 5408,
+   "joints": 64
+  },
+  {
+   "id": "police-male-03",
+   "file": "humans/police-male-03.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Police",
+   "tris": 6203,
+   "joints": 80
+  },
+  {
+   "id": "police-male-04",
+   "file": "humans/police-male-04.glb",
+   "gender": "Nam",
+   "age": "Trưởng thành",
+   "region": "Đa quốc gia",
+   "outfit": "Police",
+   "tris": 6394,
+   "joints": 80
+  },
+  {
+   "id": "police-male-05",
+   "file": "humans/police-male-05.glb",
+   "gender": "Nam",
+   "age": "Trung niên/Lớn tuổi",
+   "region": "Đa quốc gia",
+   "outfit": "Police",
+   "tris": 3846,
+   "joints": 80
+  }
+ ]
+}

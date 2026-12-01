@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.vite/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+# Thư viện model gốc (1,1 GB) không đưa vào git: kiểm tra bằng models/MANIFEST.sha256 (npm run verify:models)
+models/**/*.glb
+# Decoder Babylon tự host được tải bằng npm run setup:decoders (pin theo version)
+apps/web/public/babylon/
+# Asset sinh ra từ pipeline
+apps/web/public/assets/generated/
+qa-out/
+qa-out-dev.log

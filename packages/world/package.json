@@ -1,0 +1,9 @@
+{
+  "name": "@vn/world",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@babylonjs/core": "9.38.0", "@vn/shared": "*", "@vnhcm/core": "file:../../vendor/vnhcm/vnhcm-core-0.4.0.tgz", "@vnhcm/formats": "file:../../vendor/vnhcm/vnhcm-formats-0.4.0.tgz" }
+}

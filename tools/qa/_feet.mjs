@@ -1,0 +1,15 @@
+import { chromium } from 'playwright-core';
+import path from 'node:path';
+const exe = path.join(process.env.PROGRAMFILES, 'Google/Chrome/Application/chrome.exe');
+const out = process.argv[2];
+const browser = await chromium.launch({ executablePath: exe, headless: true, args: ['--ignore-gpu-blocklist', '--enable-gpu'] });
+const page = await browser.newPage({ viewport: { width: 1600, height: 900 } });
+await page.addInitScript(() => { localStorage.setItem('vn.settings', JSON.stringify({ showStats: true, tier: 'high' })); });
+await page.goto('http://127.0.0.1:5190/');
+await page.getByRole('button', { name: /CHƠI NGAY/ }).click(); await page.locator('.chapter-card').first().click();
+await page.waitForSelector('.hud', { timeout: 120000 }); await page.waitForTimeout(3000);
+console.log(await page.evaluate(() => { const rt = window.__vn; rt.player.place(793.3, .2, -2123.9, 1.2); return 'ok'; }));
+await page.waitForTimeout(3000);
+console.log(await page.evaluate(() => { const rt = window.__vn; return JSON.stringify({ y: rt.player.y, surf: rt.life.surfaceAt(rt.player.x, rt.player.z), det: rt.walk.detailed(rt.player.x, rt.player.z), floor: rt.walk.floor(rt.player.x, rt.player.z, .5, .3) }); }));
+await page.screenshot({ path: `${out}/feet-road.png` });
+await browser.close();

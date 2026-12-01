@@ -1,0 +1,4979 @@
+[
+  {
+    "id": "agile-starfighter-89805f",
+    "name": "Agile Starfighter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 3707,
+    "file": "agile-starfighter-89805f.glb",
+    "bytes": 425992
+  },
+  {
+    "id": "air-ambulance-helicopter-ed9acc",
+    "name": "Air Ambulance Helicopter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "hospital-kit-2ebfcb",
+    "triangles": 1686,
+    "file": "air-ambulance-helicopter-ed9acc.glb",
+    "bytes": 194756
+  },
+  {
+    "id": "airport-crash-tender-2422ba",
+    "name": "Airport Crash Tender",
+    "category": "Tàu hỏa",
+    "kit": "airport-43b137",
+    "triangles": 3324,
+    "file": "airport-crash-tender-2422ba.glb",
+    "bytes": 383856
+  },
+  {
+    "id": "airstairs-truck-de0f4b",
+    "name": "Airstairs Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2954,
+    "file": "airstairs-truck-de0f4b.glb",
+    "bytes": 337392
+  },
+  {
+    "id": "alien-raider-98249f",
+    "name": "Alien Raider",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 3632,
+    "file": "alien-raider-98249f.glb",
+    "bytes": 414280
+  },
+  {
+    "id": "ambulance-van-29919a",
+    "name": "Ambulance Van",
+    "category": "Ô tô & Xe tải",
+    "kit": "hospital-kit-2ebfcb",
+    "triangles": 1656,
+    "file": "ambulance-van-29919a.glb",
+    "bytes": 192184
+  },
+  {
+    "id": "anti-aircraft-gun-93cc80",
+    "name": "Anti-Aircraft Gun",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "polyfork",
+    "triangles": 1014,
+    "file": "anti-aircraft-gun-93cc80.glb",
+    "bytes": 117368
+  },
+  {
+    "id": "apron-passenger-bus-c46aef",
+    "name": "Apron Passenger Bus",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2662,
+    "file": "apron-passenger-bus-c46aef.glb",
+    "bytes": 326080
+  },
+  {
+    "id": "apron-sweeper-truck-937ca0",
+    "name": "Apron Sweeper Truck",
+    "category": "Công trình",
+    "kit": "airport-43b137",
+    "triangles": 2656,
+    "file": "apron-sweeper-truck-937ca0.glb",
+    "bytes": 308708
+  },
+  {
+    "id": "armoured-half-track-3deded",
+    "name": "Armoured Half-Track",
+    "category": "Ô tô & Xe tải",
+    "kit": "polyfork",
+    "triangles": 2652,
+    "file": "armoured-half-track-3deded.glb",
+    "bytes": 305332
+  },
+  {
+    "id": "army-supply-cart-8cc498",
+    "name": "Army Supply Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "three-kingdoms-settlements-a-1e817b",
+    "triangles": 2364,
+    "file": "army-supply-cart-8cc498.glb",
+    "bytes": 270140
+  },
+  {
+    "id": "articulated-dump-truck-ee50f3",
+    "name": "Articulated Dump Truck",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3078,
+    "file": "articulated-dump-truck-ee50f3.glb",
+    "bytes": 354492
+  },
+  {
+    "id": "articulated-transit-bus-6be725",
+    "name": "Articulated Transit Bus",
+    "category": "Ô tô & Xe tải",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 2578,
+    "file": "articulated-transit-bus-6be725.glb",
+    "bytes": 264160
+  },
+  {
+    "id": "aviation-fuel-tanker-truck-37ed29",
+    "name": "Aviation Fuel Tanker Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 3359,
+    "file": "aviation-fuel-tanker-truck-37ed29.glb",
+    "bytes": 386552
+  },
+  {
+    "id": "backhoe-loader-66dccb",
+    "name": "Backhoe Loader",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2980,
+    "file": "backhoe-loader-66dccb.glb",
+    "bytes": 344000
+  },
+  {
+    "id": "baggage-cart-b1bb82",
+    "name": "Baggage Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "airport-43b137",
+    "triangles": 2348,
+    "file": "baggage-cart-b1bb82.glb",
+    "bytes": 277140
+  },
+  {
+    "id": "baggage-tug-fb69f7",
+    "name": "Baggage Tug",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2946,
+    "file": "baggage-tug-fb69f7.glb",
+    "bytes": 334072
+  },
+  {
+    "id": "belt-loader-3d84fd",
+    "name": "Belt Loader",
+    "category": "Công trình",
+    "kit": "airport-43b137",
+    "triangles": 2690,
+    "file": "belt-loader-3d84fd.glb",
+    "bytes": 257244
+  },
+  {
+    "id": "box-trailer-2743e6",
+    "name": "Box Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 2954,
+    "file": "box-trailer-2743e6.glb",
+    "bytes": 337272
+  },
+  {
+    "id": "boxy-delivery-van-a3ceae",
+    "name": "Boxy Delivery Van",
+    "category": "Ô tô & Xe tải",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 1116,
+    "file": "boxy-delivery-van-a3ceae.glb",
+    "bytes": 131324
+  },
+  {
+    "id": "boxy-sedan-70s-7d55f7",
+    "name": "Boxy-sedan-70s",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 3507,
+    "file": "boxy-sedan-70s-7d55f7.glb",
+    "bytes": 395560
+  },
+  {
+    "id": "brake-coach-f83456",
+    "name": "Brake Coach",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3246,
+    "file": "brake-coach-f83456.glb",
+    "bytes": 369760
+  },
+  {
+    "id": "breakdown-crane-6a67d9",
+    "name": "Breakdown Crane",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3628,
+    "file": "breakdown-crane-6a67d9.glb",
+    "bytes": 408784
+  },
+  {
+    "id": "buckboard-wagon-59ec16",
+    "name": "Buckboard Wagon",
+    "category": "Tàu hỏa",
+    "kit": "frontier-town-a0085b",
+    "triangles": 2814,
+    "file": "buckboard-wagon-59ec16.glb",
+    "bytes": 322880
+  },
+  {
+    "id": "bumper-car-eda915",
+    "name": "Bumper Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "this-is-a-whimsical-dd1bde",
+    "triangles": 2642,
+    "file": "bumper-car-eda915.glb",
+    "bytes": 306500
+  },
+  {
+    "id": "business-jet-684611",
+    "name": "Business Jet",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 4493,
+    "file": "business-jet-684611.glb",
+    "bytes": 536688
+  },
+  {
+    "id": "caique-fishing-boat-262c24",
+    "name": "Caique Fishing Boat",
+    "category": "Tàu thuyền",
+    "kit": "mediterranean-island-village-4ac936",
+    "triangles": 2636,
+    "file": "caique-fishing-boat-262c24.glb",
+    "bytes": 310208
+  },
+  {
+    "id": "camp-canoe-c65d2a",
+    "name": "Camp Canoe",
+    "category": "Tàu thuyền",
+    "kit": "campground-lake-ad32b0",
+    "triangles": 2222,
+    "file": "camp-canoe-c65d2a.glb",
+    "bytes": 255748
+  },
+  {
+    "id": "camper-trailer-b2f706",
+    "name": "Camper Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 2396,
+    "file": "camper-trailer-b2f706.glb",
+    "bytes": 274760
+  },
+  {
+    "id": "camper-van-8d10e2",
+    "name": "Camper-van",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 3971,
+    "file": "camper-van-8d10e2.glb",
+    "bytes": 353624
+  },
+  {
+    "id": "campus-shuttle-bus-27dcaa",
+    "name": "Campus Shuttle Bus",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "university-959b66",
+    "triangles": 2616,
+    "file": "campus-shuttle-bus-27dcaa.glb",
+    "bytes": 277280
+  },
+  {
+    "id": "capital-cruiser-482162",
+    "name": "Capital Cruiser",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 4320,
+    "file": "capital-cruiser-482162.glb",
+    "bytes": 500380
+  },
+  {
+    "id": "cargo-forklift-91f591",
+    "name": "Cargo Forklift",
+    "category": "Công trình",
+    "kit": "airport-43b137",
+    "triangles": 2546,
+    "file": "cargo-forklift-91f591.glb",
+    "bytes": 289932
+  },
+  {
+    "id": "cargo-freighter-b4377e",
+    "name": "Cargo Freighter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 5151,
+    "file": "cargo-freighter-b4377e.glb",
+    "bytes": 607360
+  },
+  {
+    "id": "cargo-freighter-d89fdc",
+    "name": "Cargo Freighter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 4310,
+    "file": "cargo-freighter-d89fdc.glb",
+    "bytes": 490448
+  },
+  {
+    "id": "cargo-loader-a3da44",
+    "name": "Cargo Loader",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 1998,
+    "file": "cargo-loader-a3da44.glb",
+    "bytes": 230604
+  },
+  {
+    "id": "cargo-shuttle-7907d0",
+    "name": "Cargo Shuttle",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 1356,
+    "file": "cargo-shuttle-7907d0.glb",
+    "bytes": 159960
+  },
+  {
+    "id": "cargo-trailer-213847",
+    "name": "Cargo trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2844,
+    "file": "cargo-trailer-213847.glb",
+    "bytes": 324796
+  },
+  {
+    "id": "cargo-trailer-66ea3c",
+    "name": "Cargo Trailer",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 1252,
+    "file": "cargo-trailer-66ea3c.glb",
+    "bytes": 145984
+  },
+  {
+    "id": "cargo-walker-6b8a31",
+    "name": "Cargo walker",
+    "category": "Cổ điển & Khác",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2887,
+    "file": "cargo-walker-6b8a31.glb",
+    "bytes": 332240
+  },
+  {
+    "id": "carreta-caeccd",
+    "name": "Carreta",
+    "category": "Ô tô & Xe tải",
+    "kit": "chile-fiestas-patrias-87e847",
+    "triangles": 1424,
+    "file": "carreta-caeccd.glb",
+    "bytes": 162336
+  },
+  {
+    "id": "catering-truck-496150",
+    "name": "Catering Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2764,
+    "file": "catering-truck-496150.glb",
+    "bytes": 315364
+  },
+  {
+    "id": "cattle-wagon-0d3070",
+    "name": "Cattle Wagon",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3167,
+    "file": "cattle-wagon-0d3070.glb",
+    "bytes": 360948
+  },
+  {
+    "id": "chain-trencher-215857",
+    "name": "Chain Trencher",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3278,
+    "file": "chain-trencher-215857.glb",
+    "bytes": 377892
+  },
+  {
+    "id": "chairlift-chair-2beb2b",
+    "name": "Chairlift Chair",
+    "category": "Cổ điển & Khác",
+    "kit": "alpine-and-snow-092f66",
+    "triangles": 2596,
+    "file": "chairlift-chair-2beb2b.glb",
+    "bytes": 302368
+  },
+  {
+    "id": "cherry-picker-38c4af",
+    "name": "Cherry Picker",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2424,
+    "file": "cherry-picker-38c4af.glb",
+    "bytes": 279252
+  },
+  {
+    "id": "city-bicycle-5b67d1",
+    "name": "City Bicycle",
+    "category": "Xe máy & Xe đạp",
+    "kit": "japanese-suburban-city-street-baa482",
+    "triangles": 1670,
+    "file": "city-bicycle-5b67d1.glb",
+    "bytes": 189492
+  },
+  {
+    "id": "city-bus-49fd97",
+    "name": "City Bus",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 2008,
+    "file": "city-bus-49fd97.glb",
+    "bytes": 230864
+  },
+  {
+    "id": "city-taxi-eefa91",
+    "name": "City Taxi",
+    "category": "Ô tô & Xe tải",
+    "kit": "japanese-suburban-city-street-baa482",
+    "triangles": 1970,
+    "file": "city-taxi-eefa91.glb",
+    "bytes": 226528
+  },
+  {
+    "id": "city-tram-0d092d",
+    "name": "City Tram",
+    "category": "Tàu hỏa",
+    "kit": "japanese-suburban-city-street-baa482",
+    "triangles": 1932,
+    "file": "city-tram-0d092d.glb",
+    "bytes": 222524
+  },
+  {
+    "id": "coal-tender-0e3647",
+    "name": "Coal Tender",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3714,
+    "file": "coal-tender-0e3647.glb",
+    "bytes": 421872
+  },
+  {
+    "id": "commuter-hover-pod-5b6307",
+    "name": "Commuter Hover Pod",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 2898,
+    "file": "commuter-hover-pod-5b6307.glb",
+    "bytes": 335568
+  },
+  {
+    "id": "compact-hatchback-386417",
+    "name": "Compact Hatchback",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 1876,
+    "file": "compact-hatchback-386417.glb",
+    "bytes": 216324
+  },
+  {
+    "id": "compact-tractor-35b84b",
+    "name": "Compact Tractor",
+    "category": "Công trình",
+    "kit": "cozy-farm-cc979f",
+    "triangles": 3034,
+    "file": "compact-tractor-35b84b.glb",
+    "bytes": 344356
+  },
+  {
+    "id": "companion-bot-170074",
+    "name": "Companion bot",
+    "category": "Cổ điển & Khác",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 1850,
+    "file": "companion-bot-170074.glb",
+    "bytes": 213560
+  },
+  {
+    "id": "concrete-mixer-truck-4a8d94",
+    "name": "Concrete Mixer Truck",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3090,
+    "file": "concrete-mixer-truck-4a8d94.glb",
+    "bytes": 363992
+  },
+  {
+    "id": "concrete-pump-c073ef",
+    "name": "Concrete Pump",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3122,
+    "file": "concrete-pump-c073ef.glb",
+    "bytes": 368004
+  },
+  {
+    "id": "container-dolly-0e4b32",
+    "name": "Container Dolly",
+    "category": "Cổ điển & Khác",
+    "kit": "airport-43b137",
+    "triangles": 2510,
+    "file": "container-dolly-0e4b32.glb",
+    "bytes": 286136
+  },
+  {
+    "id": "container-loader-254a74",
+    "name": "Container Loader",
+    "category": "Công trình",
+    "kit": "airport-43b137",
+    "triangles": 2688,
+    "file": "container-loader-254a74.glb",
+    "bytes": 308716
+  },
+  {
+    "id": "convertible-60s-b76f89",
+    "name": "Convertible-60s",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 4880,
+    "file": "convertible-60s-b76f89.glb",
+    "bytes": 402264
+  },
+  {
+    "id": "covered-goods-van-34fce3",
+    "name": "Covered Goods Van",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3192,
+    "file": "covered-goods-van-34fce3.glb",
+    "bytes": 362620
+  },
+  {
+    "id": "crawler-bulldozer-b851fb",
+    "name": "Crawler Bulldozer",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3586,
+    "file": "crawler-bulldozer-b851fb.glb",
+    "bytes": 412284
+  },
+  {
+    "id": "crew-minivan-2ed5f1",
+    "name": "Crew Minivan",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 3617,
+    "file": "crew-minivan-2ed5f1.glb",
+    "bytes": 413488
+  },
+  {
+    "id": "daihachiguruma-hand-cart-c026f3",
+    "name": "Daihachiguruma Hand Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "medieval-japan-cb01ad",
+    "triangles": 1796,
+    "file": "daihachiguruma-hand-cart-c026f3.glb",
+    "bytes": 204008
+  },
+  {
+    "id": "de-icing-truck-36f09e",
+    "name": "De-Icing Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2741,
+    "file": "de-icing-truck-36f09e.glb",
+    "bytes": 310476
+  },
+  {
+    "id": "delivery-moped-1aa2ce",
+    "name": "Delivery Moped",
+    "category": "Xe máy & Xe đạp",
+    "kit": "japanese-suburban-city-street-baa482",
+    "triangles": 1752,
+    "file": "delivery-moped-1aa2ce.glb",
+    "bytes": 200796
+  },
+  {
+    "id": "delivery-truck-a9537e",
+    "name": "Delivery Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 1528,
+    "file": "delivery-truck-a9537e.glb",
+    "bytes": 176360
+  },
+  {
+    "id": "diesel-shunter-67094b",
+    "name": "Diesel Shunter",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3499,
+    "file": "diesel-shunter-67094b.glb",
+    "bytes": 397940
+  },
+  {
+    "id": "diver-propulsion-vehicle-11d8ef",
+    "name": "Diver Propulsion Vehicle",
+    "category": "Tàu thuyền",
+    "kit": "coral-reef-a7128a",
+    "triangles": 1204,
+    "file": "diver-propulsion-vehicle-11d8ef.glb",
+    "bytes": 140260
+  },
+  {
+    "id": "dock-cargo-barge-69dc4b",
+    "name": "Dock Cargo Barge",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 4070,
+    "file": "dock-cargo-barge-69dc4b.glb",
+    "bytes": 466512
+  },
+  {
+    "id": "dragon-boat-1c79b1",
+    "name": "Dragon Boat",
+    "category": "Tàu thuyền",
+    "kit": "this-is-a-whimsical-dd1bde",
+    "triangles": 3770,
+    "file": "dragon-boat-1c79b1.glb",
+    "bytes": 431324
+  },
+  {
+    "id": "drum-wheel-harvester-0408c0",
+    "name": "Drum-wheel harvester",
+    "category": "Công trình",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2790,
+    "file": "drum-wheel-harvester-0408c0.glb",
+    "bytes": 321276
+  },
+  {
+    "id": "eight-wheel-industrial-hauler-4dc3d7",
+    "name": "Eight-Wheel Industrial Hauler",
+    "category": "Cổ điển & Khác",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 2056,
+    "file": "eight-wheel-industrial-hauler-4dc3d7.glb",
+    "bytes": 238776
+  },
+  {
+    "id": "elote-cart-a8fb49",
+    "name": "Elote Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "dia-de-muertos-f2f8f8",
+    "triangles": 2596,
+    "file": "elote-cart-a8fb49.glb",
+    "bytes": 352728
+  },
+  {
+    "id": "exploration-rover-7afd91",
+    "name": "Exploration Rover",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 1902,
+    "file": "exploration-rover-7afd91.glb",
+    "bytes": 220504
+  },
+  {
+    "id": "family-crossover-suv-42027f",
+    "name": "Family Crossover SUV",
+    "category": "Ô tô & Xe tải",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 2565,
+    "file": "family-crossover-suv-42027f.glb",
+    "bytes": 294648
+  },
+  {
+    "id": "family-minivan-924de0",
+    "name": "Family Minivan",
+    "category": "Ô tô & Xe tải",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 2332,
+    "file": "family-minivan-924de0.glb",
+    "bytes": 206432
+  },
+  {
+    "id": "fire-engine-7d476b",
+    "name": "Fire Engine",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 3436,
+    "file": "fire-engine-7d476b.glb",
+    "bytes": 396344
+  },
+  {
+    "id": "flat-river-boat-6bac37",
+    "name": "Flat River Boat",
+    "category": "Tàu thuyền",
+    "kit": "medieval-japan-cb01ad",
+    "triangles": 1454,
+    "file": "flat-river-boat-6bac37.glb",
+    "bytes": 167912
+  },
+  {
+    "id": "flatbed-delivery-lorry-571458",
+    "name": "Flatbed Delivery Lorry",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2602,
+    "file": "flatbed-delivery-lorry-571458.glb",
+    "bytes": 301552
+  },
+  {
+    "id": "flatbed-wagon-53187a",
+    "name": "Flatbed Wagon",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 2724,
+    "file": "flatbed-wagon-53187a.glb",
+    "bytes": 311516
+  },
+  {
+    "id": "flower-bicycle-284d0e",
+    "name": "Flower Bicycle",
+    "category": "Xe máy & Xe đạp",
+    "kit": "dia-de-muertos-f2f8f8",
+    "triangles": 2892,
+    "file": "flower-bicycle-284d0e.glb",
+    "bytes": 341680
+  },
+  {
+    "id": "flower-seller-s-hand-d617f9",
+    "name": "Flower Seller's Hand Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "dia-de-muertos-f2f8f8",
+    "triangles": 2480,
+    "file": "flower-seller-s-hand-d617f9.glb",
+    "bytes": 286292
+  },
+  {
+    "id": "follow-me-car-b3c6a5",
+    "name": "Follow-Me Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 3010,
+    "file": "follow-me-car-b3c6a5.glb",
+    "bytes": 342480
+  },
+  {
+    "id": "food-truck-3c4e0e",
+    "name": "Food Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 2566,
+    "file": "food-truck-3c4e0e.glb",
+    "bytes": 297500
+  },
+  {
+    "id": "four-wheel-wagon-adb946",
+    "name": "Four-Wheel Wagon",
+    "category": "Tàu hỏa",
+    "kit": "medieval-village-kit-ca0b43",
+    "triangles": 2070,
+    "file": "four-wheel-wagon-adb946.glb",
+    "bytes": 233096
+  },
+  {
+    "id": "freestyle-bmx-ad7d9a",
+    "name": "Freestyle BMX",
+    "category": "Xe máy & Xe đạp",
+    "kit": "skatepark-0922a9",
+    "triangles": 2754,
+    "file": "freestyle-bmx-ad7d9a.glb",
+    "bytes": 307768
+  },
+  {
+    "id": "garbage-truck-a7ffbf",
+    "name": "Garbage Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 2036,
+    "file": "garbage-truck-a7ffbf.glb",
+    "bytes": 234316
+  },
+  {
+    "id": "gondola-cabin-c05230",
+    "name": "Gondola Cabin",
+    "category": "Cổ điển & Khác",
+    "kit": "alpine-and-snow-092f66",
+    "triangles": 2412,
+    "file": "gondola-cabin-c05230.glb",
+    "bytes": 285156
+  },
+  {
+    "id": "ground-power-unit-326361",
+    "name": "Ground Power Unit",
+    "category": "Cổ điển & Khác",
+    "kit": "airport-43b137",
+    "triangles": 2142,
+    "file": "ground-power-unit-326361.glb",
+    "bytes": 194044
+  },
+  {
+    "id": "model-of-a-gt3-32b70d",
+    "name": "GT3 Gymkhana Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "polyfork",
+    "triangles": 2802,
+    "file": "model-of-a-gt3-32b70d.glb",
+    "bytes": 284460
+  },
+  {
+    "id": "guard-s-van-6231d0",
+    "name": "Guard's Van",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3024,
+    "file": "guard-s-van-6231d0.glb",
+    "bytes": 345872
+  },
+  {
+    "id": "guideway-rail-shuttle-3d67d7",
+    "name": "Guideway Rail Shuttle",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 1316,
+    "file": "guideway-rail-shuttle-3d67d7.glb",
+    "bytes": 154484
+  },
+  {
+    "id": "gunship-d2c5a9",
+    "name": "Gunship",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 3638,
+    "file": "gunship-d2c5a9.glb",
+    "bytes": 414364
+  },
+  {
+    "id": "handcar-3e4083",
+    "name": "Handcar",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3310,
+    "file": "handcar-3e4083.glb",
+    "bytes": 371480
+  },
+  {
+    "id": "hanga-roa-fishing-boat-f09534",
+    "name": "Hanga Roa Fishing Boat",
+    "category": "Tàu thuyền",
+    "kit": "easter-island-rapa-nui-368e86",
+    "triangles": 2130,
+    "file": "hanga-roa-fishing-boat-f09534.glb",
+    "bytes": 246232
+  },
+  {
+    "id": "hatchback-80s-e95554",
+    "name": "Hatchback-80s",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 3633,
+    "file": "hatchback-80s-e95554.glb",
+    "bytes": 297732
+  },
+  {
+    "id": "hauler-cargo-trailer-3a0262",
+    "name": "Hauler Cargo Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 1382,
+    "file": "hauler-cargo-trailer-3a0262.glb",
+    "bytes": 161732
+  },
+  {
+    "id": "hayride-wagon-1641de",
+    "name": "Hayride Wagon",
+    "category": "Tàu hỏa",
+    "kit": "halloween-night-46ade4",
+    "triangles": 2628,
+    "file": "hayride-wagon-1641de.glb",
+    "bytes": 311884
+  },
+  {
+    "id": "heavy-bomber-62be39",
+    "name": "Heavy Bomber",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 3826,
+    "file": "heavy-bomber-62be39.glb",
+    "bytes": 437732
+  },
+  {
+    "id": "helicopter-9d1986",
+    "name": "Helicopter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 4429,
+    "file": "helicopter-9d1986.glb",
+    "bytes": 504216
+  },
+  {
+    "id": "hopper-wagon-b4c486",
+    "name": "Hopper Wagon",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3289,
+    "file": "hopper-wagon-b4c486.glb",
+    "bytes": 378100
+  },
+  {
+    "id": "horse-plough-85a82e",
+    "name": "Horse Plough",
+    "category": "Công trình",
+    "kit": "medieval-village-kit-ca0b43",
+    "triangles": 1439,
+    "file": "horse-plough-85a82e.glb",
+    "bytes": 165216
+  },
+  {
+    "id": "hover-cargo-skiff-cb5a8f",
+    "name": "Hover Cargo Skiff",
+    "category": "Tàu thuyền",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 1168,
+    "file": "hover-cargo-skiff-cb5a8f.glb",
+    "bytes": 134760
+  },
+  {
+    "id": "wheeled-city-coupe-5c381e",
+    "name": "Hover City Coupe",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 2582,
+    "file": "wheeled-city-coupe-5c381e.glb",
+    "bytes": 298476
+  },
+  {
+    "id": "hover-scooter-c9d027",
+    "name": "Hover Scooter",
+    "category": "Xe máy & Xe đạp",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 994,
+    "file": "hover-scooter-c9d027.glb",
+    "bytes": 113652
+  },
+  {
+    "id": "hydrant-fuel-dispenser-b87cdb",
+    "name": "Hydrant Fuel Dispenser",
+    "category": "Cổ điển & Khác",
+    "kit": "airport-43b137",
+    "triangles": 2942,
+    "file": "hydrant-fuel-dispenser-b87cdb.glb",
+    "bytes": 337572
+  },
+  {
+    "id": "infantry-landing-craft-3a45c5",
+    "name": "Infantry Landing Craft",
+    "category": "Tàu thuyền",
+    "kit": "polyfork",
+    "triangles": 1814,
+    "file": "infantry-landing-craft-3a45c5.glb",
+    "bytes": 208864
+  },
+  {
+    "id": "interceptor-9d2289",
+    "name": "Interceptor",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 3570,
+    "file": "interceptor-9d2289.glb",
+    "bytes": 406576
+  },
+  {
+    "id": "jackpot-prize-convertible-81bca8",
+    "name": "Jackpot Prize Convertible",
+    "category": "Ô tô & Xe tải",
+    "kit": "casino-3dd029",
+    "triangles": 3448,
+    "file": "jackpot-prize-convertible-81bca8.glb",
+    "bytes": 355672
+  },
+  {
+    "id": "kago-palanquin-f1b341",
+    "name": "Kago Palanquin",
+    "category": "Cổ điển & Khác",
+    "kit": "medieval-japan-cb01ad",
+    "triangles": 2026,
+    "file": "kago-palanquin-f1b341.glb",
+    "bytes": 239012
+  },
+  {
+    "id": "kei-van-211ed5",
+    "name": "Kei Van",
+    "category": "Ô tô & Xe tải",
+    "kit": "japanese-suburban-city-street-baa482",
+    "triangles": 2070,
+    "file": "kei-van-211ed5.glb",
+    "bytes": 189140
+  },
+  {
+    "id": "kid-s-bmx-bike-cec43e",
+    "name": "Kid's BMX Bike",
+    "category": "Xe máy & Xe đạp",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 2152,
+    "file": "kid-s-bmx-bike-cec43e.glb",
+    "bytes": 243896
+  },
+  {
+    "id": "lake-kayak-930d0b",
+    "name": "Lake Kayak",
+    "category": "Tàu thuyền",
+    "kit": "campground-lake-ad32b0",
+    "triangles": 2266,
+    "file": "lake-kayak-930d0b.glb",
+    "bytes": 260000
+  },
+  {
+    "id": "lake-rowing-skiff-4916e7",
+    "name": "Lake Rowing Skiff",
+    "category": "Tàu thuyền",
+    "kit": "campground-lake-ad32b0",
+    "triangles": 2444,
+    "file": "lake-rowing-skiff-4916e7.glb",
+    "bytes": 283204
+  },
+  {
+    "id": "lavatory-service-truck-023f33",
+    "name": "Lavatory Service Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2810,
+    "file": "lavatory-service-truck-023f33.glb",
+    "bytes": 321628
+  },
+  {
+    "id": "lighter-than-air-tender-0c7361",
+    "name": "Lighter-than-air tender",
+    "category": "Tàu hỏa",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2330,
+    "file": "lighter-than-air-tender-0c7361.glb",
+    "bytes": 269988
+  },
+  {
+    "id": "mainline-diesel-locomotive-33ef97",
+    "name": "Mainline Diesel Locomotive",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3570,
+    "file": "mainline-diesel-locomotive-33ef97.glb",
+    "bytes": 408156
+  },
+  {
+    "id": "manual-pallet-jack-1a842e",
+    "name": "Manual Pallet Jack",
+    "category": "Cổ điển & Khác",
+    "kit": "warehouse-and-logistics-activity-f7e79d",
+    "triangles": 1650,
+    "file": "manual-pallet-jack-1a842e.glb",
+    "bytes": 188560
+  },
+  {
+    "id": "marigold-pickup-f4b6f9",
+    "name": "Marigold Pickup",
+    "category": "Ô tô & Xe tải",
+    "kit": "dia-de-muertos-f2f8f8",
+    "triangles": 2770,
+    "file": "marigold-pickup-f4b6f9.glb",
+    "bytes": 344844
+  },
+  {
+    "id": "medium-tank-65da6b",
+    "name": "Medium Tank",
+    "category": "Ô tô & Xe tải",
+    "kit": "polyfork",
+    "triangles": 2534,
+    "file": "medium-tank-65da6b.glb",
+    "bytes": 301064
+  },
+  {
+    "id": "military-cargo-truck-652f66",
+    "name": "Military Cargo Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "polyfork",
+    "triangles": 2284,
+    "file": "military-cargo-truck-652f66.glb",
+    "bytes": 264560
+  },
+  {
+    "id": "mine-cart-21d7f0",
+    "name": "Mine Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "frontier-town-a0085b",
+    "triangles": 2187,
+    "file": "mine-cart-21d7f0.glb",
+    "bytes": 252808
+  },
+  {
+    "id": "mini-excavator-cbe1ae",
+    "name": "Mini Excavator",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2586,
+    "file": "mini-excavator-cbe1ae.glb",
+    "bytes": 297248
+  },
+  {
+    "id": "mobile-bench-cart-4b3ff5",
+    "name": "Mobile Bench Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "research-lab-9b9b5d",
+    "triangles": 2182,
+    "file": "mobile-bench-cart-4b3ff5.glb",
+    "bytes": 259528
+  },
+  {
+    "id": "mobile-crane-671d3f",
+    "name": "Mobile Crane",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3091,
+    "file": "mobile-crane-671d3f.glb",
+    "bytes": 364328
+  },
+  {
+    "id": "motorcycle-and-sidecar-7d39b8",
+    "name": "Motorcycle And Sidecar",
+    "category": "Xe máy & Xe đạp",
+    "kit": "polyfork",
+    "triangles": 2396,
+    "file": "motorcycle-and-sidecar-7d39b8.glb",
+    "bytes": 271444
+  },
+  {
+    "id": "mounted-bed-crossbow-edb36f",
+    "name": "Mounted Bed Crossbow",
+    "category": "Cổ điển & Khác",
+    "kit": "three-kingdoms-settlements-a-1e817b",
+    "triangles": 3350,
+    "file": "mounted-bed-crossbow-edb36f.glb",
+    "bytes": 383576
+  },
+  {
+    "id": "multi-legged-tiller-24ca96",
+    "name": "Multi-legged tiller",
+    "category": "Cổ điển & Khác",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2546,
+    "file": "multi-legged-tiller-24ca96.glb",
+    "bytes": 293752
+  },
+  {
+    "id": "multi-wheel-crawler-loader-609591",
+    "name": "Multi-Wheel Crawler Loader",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 2188,
+    "file": "multi-wheel-crawler-loader-609591.glb",
+    "bytes": 256436
+  },
+  {
+    "id": "municipal-snowplough-truck-ab4ef7",
+    "name": "Municipal Snowplough Truck",
+    "category": "Công trình",
+    "kit": "christmas-village-fbc27a",
+    "triangles": 2579,
+    "file": "municipal-snowplough-truck-ab4ef7.glb",
+    "bytes": 296052
+  },
+  {
+    "id": "muscle-car-60s-524d46",
+    "name": "Muscle-car-60s",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 4271,
+    "file": "muscle-car-60s-524d46.glb",
+    "bytes": 482676
+  },
+  {
+    "id": "narrow-body-airliner-619183",
+    "name": "Narrow-Body Airliner",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 5885,
+    "file": "narrow-body-airliner-619183.glb",
+    "bytes": 708896
+  },
+  {
+    "id": "nitrogen-dewar-wheeled-c9986e",
+    "name": "Nitrogen Dewar (Wheeled)",
+    "category": "Cổ điển & Khác",
+    "kit": "research-lab-9b9b5d",
+    "triangles": 1744,
+    "file": "nitrogen-dewar-wheeled-c9986e.glb",
+    "bytes": 203008
+  },
+  {
+    "id": "official-s-horse-carriage-90d177",
+    "name": "Official's Horse Carriage",
+    "category": "Tàu hỏa",
+    "kit": "three-kingdoms-settlements-a-1e817b",
+    "triangles": 2904,
+    "file": "official-s-horse-carriage-90d177.glb",
+    "bytes": 326220
+  },
+  {
+    "id": "one-person-submarine-0b9d14",
+    "name": "One-Person Submarine",
+    "category": "Tàu thuyền",
+    "kit": "coral-reef-a7128a",
+    "triangles": 2590,
+    "file": "one-person-submarine-0b9d14.glb",
+    "bytes": 299340
+  },
+  {
+    "id": "open-goods-wagon-998292",
+    "name": "Open Goods Wagon",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3224,
+    "file": "open-goods-wagon-998292.glb",
+    "bytes": 366056
+  },
+  {
+    "id": "ox-cart-9c857f",
+    "name": "Ox Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "medieval-japan-cb01ad",
+    "triangles": 1296,
+    "file": "ox-cart-9c857f.glb",
+    "bytes": 146600
+  },
+  {
+    "id": "ox-cart-c12bca",
+    "name": "Ox Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "three-kingdoms-settlements-a-1e817b",
+    "triangles": 1936,
+    "file": "ox-cart-c12bca.glb",
+    "bytes": 219028
+  },
+  {
+    "id": "painted-rowing-boat-ca5c1a",
+    "name": "Painted Rowing Boat",
+    "category": "Tàu thuyền",
+    "kit": "mediterranean-island-village-4ac936",
+    "triangles": 2559,
+    "file": "painted-rowing-boat-ca5c1a.glb",
+    "bytes": 293712
+  },
+  {
+    "id": "passenger-carriage-de9d58",
+    "name": "Passenger Carriage",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3252,
+    "file": "passenger-carriage-de9d58.glb",
+    "bytes": 371544
+  },
+  {
+    "id": "patrol-cruiser-bed309",
+    "name": "Patrol Cruiser",
+    "category": "Ô tô & Xe tải",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 3278,
+    "file": "patrol-cruiser-bed309.glb",
+    "bytes": 427904
+  },
+  {
+    "id": "pickup-truck-a34bf2",
+    "name": "Pickup Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 3383,
+    "file": "pickup-truck-a34bf2.glb",
+    "bytes": 396148
+  },
+  {
+    "id": "pickup-truck-70s-8c0080",
+    "name": "Pickup-truck-70s",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 3750,
+    "file": "pickup-truck-70s-8c0080.glb",
+    "bytes": 424952
+  },
+  {
+    "id": "pirate-brigantine-c29c57",
+    "name": "Pirate Brigantine",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 4044,
+    "file": "pirate-brigantine-c29c57.glb",
+    "bytes": 462928
+  },
+  {
+    "id": "pirate-galleon-2e9aea",
+    "name": "Pirate Galleon",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 4461,
+    "file": "pirate-galleon-2e9aea.glb",
+    "bytes": 508928
+  },
+  {
+    "id": "pirate-sloop-d8ead0",
+    "name": "Pirate Sloop",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 4773,
+    "file": "pirate-sloop-d8ead0.glb",
+    "bytes": 545468
+  },
+  {
+    "id": "pirate-sloop-hull-89cd04",
+    "name": "Pirate Sloop Hull",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 4347,
+    "file": "pirate-sloop-hull-89cd04.glb",
+    "bytes": 497876
+  },
+  {
+    "id": "piste-basher-snowcat-92fe8b",
+    "name": "Piste Basher Snowcat",
+    "category": "Công trình",
+    "kit": "alpine-and-snow-092f66",
+    "triangles": 3178,
+    "file": "piste-basher-snowcat-92fe8b.glb",
+    "bytes": 368252
+  },
+  {
+    "id": "police-cruiser-a2d25e",
+    "name": "Police Cruiser",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 2130,
+    "file": "police-cruiser-a2d25e.glb",
+    "bytes": 244916
+  },
+  {
+    "id": "pop-top-camper-van-62a322",
+    "name": "Pop-Top Camper Van",
+    "category": "Ô tô & Xe tải",
+    "kit": "campground-lake-ad32b0",
+    "triangles": 2626,
+    "file": "pop-top-camper-van-62a322.glb",
+    "bytes": 302532
+  },
+  {
+    "id": "pora-reed-float-ed9d7e",
+    "name": "Pora Reed Float",
+    "category": "Tàu thuyền",
+    "kit": "easter-island-rapa-nui-368e86",
+    "triangles": 2494,
+    "file": "pora-reed-float-ed9d7e.glb",
+    "bytes": 286112
+  },
+  {
+    "id": "procession-float-45cf1e",
+    "name": "Procession Float",
+    "category": "Tàu thuyền",
+    "kit": "dia-de-muertos-f2f8f8",
+    "triangles": 3448,
+    "file": "procession-float-45cf1e.glb",
+    "bytes": 461996
+  },
+  {
+    "id": "pushback-tug-8eab46",
+    "name": "Pushback Tug",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2579,
+    "file": "pushback-tug-8eab46.glb",
+    "bytes": 294356
+  },
+  {
+    "id": "railbus-e972f3",
+    "name": "Railbus",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3166,
+    "file": "railbus-e972f3.glb",
+    "bytes": 362560
+  },
+  {
+    "id": "railway-cartage-lorry-c51950",
+    "name": "Railway Cartage Lorry",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 4430,
+    "file": "railway-cartage-lorry-c51950.glb",
+    "bytes": 504356
+  },
+  {
+    "id": "ranger-pickup-truck-97057d",
+    "name": "Ranger Pickup Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "nature-forest-kit-f29d6a",
+    "triangles": 4580,
+    "file": "ranger-pickup-truck-97057d.glb",
+    "bytes": 518120
+  },
+  {
+    "id": "regional-turboprop-097f26",
+    "name": "Regional Turboprop",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 4788,
+    "file": "regional-turboprop-097f26.glb",
+    "bytes": 566388
+  },
+  {
+    "id": "regolith-excavator-06689b",
+    "name": "Regolith Excavator",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 1968,
+    "file": "regolith-excavator-06689b.glb",
+    "bytes": 223984
+  },
+  {
+    "id": "rental-scooter-031ee2",
+    "name": "Rental Scooter",
+    "category": "Xe máy & Xe đạp",
+    "kit": "mediterranean-island-village-4ac936",
+    "triangles": 2872,
+    "file": "rental-scooter-031ee2.glb",
+    "bytes": 325312
+  },
+  {
+    "id": "riding-lawn-tractor-09e93c",
+    "name": "Riding Lawn Tractor",
+    "category": "Công trình",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 1960,
+    "file": "riding-lawn-tractor-09e93c.glb",
+    "bytes": 226816
+  },
+  {
+    "id": "rigid-site-dumper-224eb0",
+    "name": "Rigid Site Dumper",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2701,
+    "file": "rigid-site-dumper-224eb0.glb",
+    "bytes": 305496
+  },
+  {
+    "id": "river-barge-9b9f3d",
+    "name": "River Barge",
+    "category": "Tàu thuyền",
+    "kit": "three-kingdoms-settlements-a-1e817b",
+    "triangles": 2652,
+    "file": "river-barge-9b9f3d.glb",
+    "bytes": 303980
+  },
+  {
+    "id": "river-paddle-steamer-9984d3",
+    "name": "River Paddle Steamer",
+    "category": "Tàu thuyền",
+    "kit": "this-is-a-whimsical-dd1bde",
+    "triangles": 3804,
+    "file": "river-paddle-steamer-9984d3.glb",
+    "bytes": 469424
+  },
+  {
+    "id": "rooted-gantry-arm-f35c8f",
+    "name": "Rooted gantry arm",
+    "category": "Cổ điển & Khác",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2549,
+    "file": "rooted-gantry-arm-f35c8f.glb",
+    "bytes": 292392
+  },
+  {
+    "id": "rowboat-c42d85",
+    "name": "Rowboat",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 694,
+    "file": "rowboat-c42d85.glb",
+    "bytes": 82540
+  },
+  {
+    "id": "rowing-dinghy-022673",
+    "name": "Rowing Dinghy",
+    "category": "Tàu thuyền",
+    "kit": "coast-and-boardwalk-d883fd",
+    "triangles": 2265,
+    "file": "rowing-dinghy-022673.glb",
+    "bytes": 260196
+  },
+  {
+    "id": "rv-travel-trailer-bd53d7",
+    "name": "RV Travel Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "campground-lake-ad32b0",
+    "triangles": 2756,
+    "file": "rv-travel-trailer-bd53d7.glb",
+    "bytes": 316940
+  },
+  {
+    "id": "salvage-hand-cart-222304",
+    "name": "Salvage hand cart",
+    "category": "Cổ điển & Khác",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2397,
+    "file": "salvage-hand-cart-222304.glb",
+    "bytes": 272452
+  },
+  {
+    "id": "santa-s-sleigh-f1a047",
+    "name": "Santa's Sleigh",
+    "category": "Cổ điển & Khác",
+    "kit": "christmas-village-fbc27a",
+    "triangles": 2858,
+    "file": "santa-s-sleigh-f1a047.glb",
+    "bytes": 327896
+  },
+  {
+    "id": "scissor-lift-platform-3eae3f",
+    "name": "Scissor Lift Platform",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2337,
+    "file": "scissor-lift-platform-3eae3f.glb",
+    "bytes": 278012
+  },
+  {
+    "id": "scout-jeep-c02efe",
+    "name": "Scout Jeep",
+    "category": "Ô tô & Xe tải",
+    "kit": "polyfork",
+    "triangles": 1772,
+    "file": "scout-jeep-c02efe.glb",
+    "bytes": 206144
+  },
+  {
+    "id": "scout-ship-289ccc",
+    "name": "Scout Ship",
+    "category": "Tàu thuyền",
+    "kit": "spaceship-wars-kit-234642",
+    "triangles": 3418,
+    "file": "scout-ship-289ccc.glb",
+    "bytes": 391660
+  },
+  {
+    "id": "scrap-built-aeroplane-65ac95",
+    "name": "Scrap-built aeroplane",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 2662,
+    "file": "scrap-built-aeroplane-65ac95.glb",
+    "bytes": 310564
+  },
+  {
+    "id": "sea-kayak-97b592",
+    "name": "Sea Kayak",
+    "category": "Tàu thuyền",
+    "kit": "coast-and-boardwalk-d883fd",
+    "triangles": 2159,
+    "file": "sea-kayak-97b592.glb",
+    "bytes": 248728
+  },
+  {
+    "id": "security-patrol-cruiser-b40d27",
+    "name": "Security Patrol Cruiser",
+    "category": "Ô tô & Xe tải",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 1066,
+    "file": "security-patrol-cruiser-b40d27.glb",
+    "bytes": 124564
+  },
+  {
+    "id": "semi-tractor-e9455c",
+    "name": "Semi Tractor",
+    "category": "Công trình",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 3719,
+    "file": "semi-tractor-e9455c.glb",
+    "bytes": 425640
+  },
+  {
+    "id": "ship-s-longboat-f159fd",
+    "name": "Ship's Longboat",
+    "category": "Tàu thuyền",
+    "kit": "pirate-cove-2ebea4",
+    "triangles": 3626,
+    "file": "ship-s-longboat-f159fd.glb",
+    "bytes": 414776
+  },
+  {
+    "id": "single-engine-fighter-a6addf",
+    "name": "Single-Engine Fighter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "polyfork",
+    "triangles": 2038,
+    "file": "single-engine-fighter-a6addf.glb",
+    "bytes": 238208
+  },
+  {
+    "id": "single-engine-light-aircraft-24478f",
+    "name": "Single-Engine Light Aircraft",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 3753,
+    "file": "single-engine-light-aircraft-24478f.glb",
+    "bytes": 443328
+  },
+  {
+    "id": "six-wheel-utility-truck-c8f599",
+    "name": "Six-Wheel Utility Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "chrome-arcology-transit-kit-87a0e1",
+    "triangles": 2162,
+    "file": "six-wheel-utility-truck-c8f599.glb",
+    "bytes": 252384
+  },
+  {
+    "id": "skate-team-tour-van-fb3c89",
+    "name": "Skate Team Tour Van",
+    "category": "Ô tô & Xe tải",
+    "kit": "skatepark-0922a9",
+    "triangles": 2736,
+    "file": "skate-team-tour-van-fb3c89.glb",
+    "bytes": 284912
+  },
+  {
+    "id": "skateboard-667a82",
+    "name": "Skateboard",
+    "category": "Xe máy & Xe đạp",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 1592,
+    "file": "skateboard-667a82.glb",
+    "bytes": 187064
+  },
+  {
+    "id": "skid-steer-loader-268f4d",
+    "name": "Skid-Steer Loader",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2626,
+    "file": "skid-steer-loader-268f4d.glb",
+    "bytes": 299668
+  },
+  {
+    "id": "small-fishing-boat-4ac0e3",
+    "name": "Small Fishing Boat",
+    "category": "Tàu thuyền",
+    "kit": "coast-and-boardwalk-d883fd",
+    "triangles": 2999,
+    "file": "small-fishing-boat-4ac0e3.glb",
+    "bytes": 350988
+  },
+  {
+    "id": "snowmobile-e0fef3",
+    "name": "Snowmobile",
+    "category": "Cổ điển & Khác",
+    "kit": "alpine-and-snow-092f66",
+    "triangles": 2653,
+    "file": "snowmobile-e0fef3.glb",
+    "bytes": 307768
+  },
+  {
+    "id": "stagecoach-94db88",
+    "name": "Stagecoach",
+    "category": "Cổ điển & Khác",
+    "kit": "frontier-town-a0085b",
+    "triangles": 2654,
+    "file": "stagecoach-94db88.glb",
+    "bytes": 309304
+  },
+  {
+    "id": "station-wagon-70s-11d67b",
+    "name": "Station-wagon-70s",
+    "category": "Tàu hỏa",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 4005,
+    "file": "station-wagon-70s-11d67b.glb",
+    "bytes": 451536
+  },
+  {
+    "id": "steam-mule-tractor-00badc",
+    "name": "Steam mule tractor",
+    "category": "Công trình",
+    "kit": "salvage-commons-d0be9f",
+    "triangles": 3000,
+    "file": "steam-mule-tractor-00badc.glb",
+    "bytes": 343236
+  },
+  {
+    "id": "stretch-limousine-284b73",
+    "name": "Stretch Limousine",
+    "category": "Ô tô & Xe tải",
+    "kit": "casino-3dd029",
+    "triangles": 2690,
+    "file": "stretch-limousine-284b73.glb",
+    "bytes": 305388
+  },
+  {
+    "id": "stunt-scooter-d98af3",
+    "name": "Stunt Scooter",
+    "category": "Xe máy & Xe đạp",
+    "kit": "skatepark-0922a9",
+    "triangles": 1850,
+    "file": "stunt-scooter-d98af3.glb",
+    "bytes": 208436
+  },
+  {
+    "id": "suburban-pickup-truck-d15ea2",
+    "name": "Suburban Pickup Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 2339,
+    "file": "suburban-pickup-truck-d15ea2.glb",
+    "bytes": 268764
+  },
+  {
+    "id": "sunken-fishing-boat-061c70",
+    "name": "Sunken Fishing Boat",
+    "category": "Tàu thuyền",
+    "kit": "coral-reef-a7128a",
+    "triangles": 1192,
+    "file": "sunken-fishing-boat-061c70.glb",
+    "bytes": 142236
+  },
+  {
+    "id": "survey-drone-7c71f9",
+    "name": "Survey Drone",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 1242,
+    "file": "survey-drone-7c71f9.glb",
+    "bytes": 147192
+  },
+  {
+    "id": "swan-pedal-boat-8dc50b",
+    "name": "Swan Pedal Boat",
+    "category": "Tàu thuyền",
+    "kit": "this-is-a-whimsical-dd1bde",
+    "triangles": 2382,
+    "file": "swan-pedal-boat-8dc50b.glb",
+    "bytes": 274132
+  },
+  {
+    "id": "tandem-road-roller-f7d8f3",
+    "name": "Tandem Road Roller",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2426,
+    "file": "tandem-road-roller-f7d8f3.glb",
+    "bytes": 275096
+  },
+  {
+    "id": "tank-steam-locomotive-314bb1",
+    "name": "Tank Steam Locomotive",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3713,
+    "file": "tank-steam-locomotive-314bb1.glb",
+    "bytes": 424284
+  },
+  {
+    "id": "tank-wagon-d860fa",
+    "name": "Tank Wagon",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 3416,
+    "file": "tank-wagon-d860fa.glb",
+    "bytes": 384444
+  },
+  {
+    "id": "team-minibus-f14295",
+    "name": "Team Minibus",
+    "category": "Ô tô & Xe tải",
+    "kit": "stadium-5db167",
+    "triangles": 2404,
+    "file": "team-minibus-f14295.glb",
+    "bytes": 257144
+  },
+  {
+    "id": "teardrop-trailer-580e25",
+    "name": "Teardrop Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "campground-lake-ad32b0",
+    "triangles": 3012,
+    "file": "teardrop-trailer-580e25.glb",
+    "bytes": 346636
+  },
+  {
+    "id": "telehandler-88c668",
+    "name": "Telehandler",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2583,
+    "file": "telehandler-88c668.glb",
+    "bytes": 299340
+  },
+  {
+    "id": "tender-steam-locomotive-8e2a82",
+    "name": "Tender Steam Locomotive",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 4531,
+    "file": "tender-steam-locomotive-8e2a82.glb",
+    "bytes": 519232
+  },
+  {
+    "id": "three-wheeled-delivery-mini-744094",
+    "name": "Three-Wheeled Delivery Mini Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "mediterranean-island-village-4ac936",
+    "triangles": 3266,
+    "file": "three-wheeled-delivery-mini-744094.glb",
+    "bytes": 371380
+  },
+  {
+    "id": "tipping-trailer-061095",
+    "name": "Tipping Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "cozy-farm-cc979f",
+    "triangles": 1386,
+    "file": "tipping-trailer-061095.glb",
+    "bytes": 158852
+  },
+  {
+    "id": "touring-motorcycle-3b1ad3",
+    "name": "Touring Motorcycle",
+    "category": "Xe máy & Xe đạp",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 3340,
+    "file": "touring-motorcycle-3b1ad3.glb",
+    "bytes": 405796
+  },
+  {
+    "id": "tow-truck-7d04f8",
+    "name": "Tow Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "roadside-americana-50d40c",
+    "triangles": 3115,
+    "file": "tow-truck-7d04f8.glb",
+    "bytes": 362812
+  },
+  {
+    "id": "towbarless-pushback-tug-989602",
+    "name": "Towbarless Pushback Tug",
+    "category": "Ô tô & Xe tải",
+    "kit": "airport-43b137",
+    "triangles": 2482,
+    "file": "towbarless-pushback-tug-989602.glb",
+    "bytes": 283188
+  },
+  {
+    "id": "towed-field-howitzer-bb9a08",
+    "name": "Towed Field Howitzer",
+    "category": "Cổ điển & Khác",
+    "kit": "polyfork",
+    "triangles": 1744,
+    "file": "towed-field-howitzer-bb9a08.glb",
+    "bytes": 200336
+  },
+  {
+    "id": "tower-crane-top-d8d9c9",
+    "name": "Tower Crane Top",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2521,
+    "file": "tower-crane-top-d8d9c9.glb",
+    "bytes": 297308
+  },
+  {
+    "id": "town-car-56eeb6",
+    "name": "Town Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 1770,
+    "file": "town-car-56eeb6.glb",
+    "bytes": 204660
+  },
+  {
+    "id": "track-maintenance-trolley-50cb76",
+    "name": "Track Maintenance Trolley",
+    "category": "Tàu hỏa",
+    "kit": "countryside-railway-9b4c57",
+    "triangles": 2808,
+    "file": "track-maintenance-trolley-50cb76.glb",
+    "bytes": 317776
+  },
+  {
+    "id": "tracked-crawler-a7c5ff",
+    "name": "Tracked Crawler",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "space-base-kit-cf65de",
+    "triangles": 2656,
+    "file": "tracked-crawler-a7c5ff.glb",
+    "bytes": 305964
+  },
+  {
+    "id": "tracked-excavator-8ebd3c",
+    "name": "Tracked Excavator",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 2800,
+    "file": "tracked-excavator-8ebd3c.glb",
+    "bytes": 333228
+  },
+  {
+    "id": "traction-trebuchet-1e5d18",
+    "name": "Traction Trebuchet",
+    "category": "Cổ điển & Khác",
+    "kit": "three-kingdoms-settlements-a-1e817b",
+    "triangles": 2412,
+    "file": "traction-trebuchet-1e5d18.glb",
+    "bytes": 291948
+  },
+  {
+    "id": "trireme-warship-f15a0e",
+    "name": "Trireme Warship",
+    "category": "Tàu thuyền",
+    "kit": "myths-of-olympus-d03622",
+    "triangles": 4384,
+    "file": "trireme-warship-f15a0e.glb",
+    "bytes": 560140
+  },
+  {
+    "id": "twin-engine-piston-light-f417c7",
+    "name": "Twin-Engine Piston Light Aircraft",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 3639,
+    "file": "twin-engine-piston-light-f417c7.glb",
+    "bytes": 435204
+  },
+  {
+    "id": "two-horse-chariot-ef39c3",
+    "name": "Two-Horse Chariot",
+    "category": "Cổ điển & Khác",
+    "kit": "myths-of-olympus-d03622",
+    "triangles": 2588,
+    "file": "two-horse-chariot-ef39c3.glb",
+    "bytes": 291772
+  },
+  {
+    "id": "two-seat-toboggan-09392b",
+    "name": "Two-Seat Toboggan",
+    "category": "Cổ điển & Khác",
+    "kit": "christmas-village-fbc27a",
+    "triangles": 2940,
+    "file": "two-seat-toboggan-09392b.glb",
+    "bytes": 336496
+  },
+  {
+    "id": "two-wheel-supply-trailer-90d380",
+    "name": "Two-Wheel Supply Trailer",
+    "category": "Cổ điển & Khác",
+    "kit": "polyfork",
+    "triangles": 1564,
+    "file": "two-wheel-supply-trailer-90d380.glb",
+    "bytes": 180792
+  },
+  {
+    "id": "vaka-ama-outrigger-canoe-2fc79a",
+    "name": "Vaka Ama Outrigger Canoe",
+    "category": "Tàu thuyền",
+    "kit": "easter-island-rapa-nui-368e86",
+    "triangles": 1654,
+    "file": "vaka-ama-outrigger-canoe-2fc79a.glb",
+    "bytes": 190260
+  },
+  {
+    "id": "vintage-hearse-3b2ec1",
+    "name": "Vintage Hearse",
+    "category": "Ô tô & Xe tải",
+    "kit": "halloween-night-46ade4",
+    "triangles": 2694,
+    "file": "vintage-hearse-3b2ec1.glb",
+    "bytes": 310508
+  },
+  {
+    "id": "wedge-coupe-80s-9f8b5e",
+    "name": "Wedge-coupe-80s",
+    "category": "Ô tô & Xe tải",
+    "kit": "racing-cars-kit-660d53",
+    "triangles": 3748,
+    "file": "wedge-coupe-80s-9f8b5e.glb",
+    "bytes": 423888
+  },
+  {
+    "id": "wheelbarrow-13f422",
+    "name": "Wheelbarrow",
+    "category": "Cổ điển & Khác",
+    "kit": "medieval-village-kit-ca0b43",
+    "triangles": 1132,
+    "file": "wheelbarrow-13f422.glb",
+    "bytes": 130004
+  },
+  {
+    "id": "wheeled-loader-29dc45",
+    "name": "Wheeled Loader",
+    "category": "Công trình",
+    "kit": "construction-site-9e40b0",
+    "triangles": 3016,
+    "file": "wheeled-loader-29dc45.glb",
+    "bytes": 342128
+  },
+  {
+    "id": "widebody-airliner-ae0a5a",
+    "name": "Widebody Airliner",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "airport-43b137",
+    "triangles": 7483,
+    "file": "widebody-airliner-ae0a5a.glb",
+    "bytes": 893144
+  },
+  {
+    "id": "wooden-canoe-1d00c5",
+    "name": "Wooden Canoe",
+    "category": "Tàu thuyền",
+    "kit": "nature-forest-kit-f29d6a",
+    "triangles": 1020,
+    "file": "wooden-canoe-1d00c5.glb",
+    "bytes": 118604
+  },
+  {
+    "id": "wooden-cart-bf83d8",
+    "name": "Wooden Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "medieval-village-kit-ca0b43",
+    "triangles": 1746,
+    "file": "wooden-cart-bf83d8.glb",
+    "bytes": 197208
+  },
+  {
+    "id": "wooden-hand-cart-3ae5b5",
+    "name": "Wooden Hand Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "nature-forest-kit-f29d6a",
+    "triangles": 1416,
+    "file": "wooden-hand-cart-3ae5b5.glb",
+    "bytes": 162028
+  },
+  {
+    "id": "wooden-rowboat-916981",
+    "name": "Wooden Rowboat",
+    "category": "Tàu thuyền",
+    "kit": "nature-forest-kit-f29d6a",
+    "triangles": 1262,
+    "file": "wooden-rowboat-916981.glb",
+    "bytes": 147380
+  },
+  {
+    "id": "wooden-runner-sled-30bcc1",
+    "name": "Wooden Runner Sled",
+    "category": "Cổ điển & Khác",
+    "kit": "christmas-village-fbc27a",
+    "triangles": 2067,
+    "file": "wooden-runner-sled-30bcc1.glb",
+    "bytes": 235812
+  },
+  {
+    "id": "yellow-cab-8df4a0",
+    "name": "Yellow Cab",
+    "category": "Ô tô & Xe tải",
+    "kit": "nyc-city-kit-fbca88",
+    "triangles": 1926,
+    "file": "yellow-cab-8df4a0.glb",
+    "bytes": 221504
+  },
+  {
+    "id": "yellow-school-bus-0fd3b6",
+    "name": "Yellow School Bus",
+    "category": "Ô tô & Xe tải",
+    "kit": "neighborhood-pathways-kit-a992cf",
+    "triangles": 2857,
+    "file": "yellow-school-bus-0fd3b6.glb",
+    "bytes": 270604
+  },
+  {
+    "id": "kenney-car-ambulance",
+    "name": "Ambulance",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-ambulance.glb",
+    "bytes": 233612
+  },
+  {
+    "id": "kenney-car-delivery-flat",
+    "name": "Delivery Flat",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-delivery-flat.glb",
+    "bytes": 214456
+  },
+  {
+    "id": "kenney-car-delivery",
+    "name": "Delivery",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-delivery.glb",
+    "bytes": 240264
+  },
+  {
+    "id": "kenney-car-firetruck",
+    "name": "Firetruck",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-firetruck.glb",
+    "bytes": 232448
+  },
+  {
+    "id": "kenney-car-garbage-truck",
+    "name": "Garbage Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-garbage-truck.glb",
+    "bytes": 268224
+  },
+  {
+    "id": "kenney-car-hatchback-sports",
+    "name": "Hatchback Sports",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-hatchback-sports.glb",
+    "bytes": 197804
+  },
+  {
+    "id": "kenney-car-kart-oobi",
+    "name": "Kart Oobi",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-kart-oobi.glb",
+    "bytes": 251516
+  },
+  {
+    "id": "kenney-car-kart-oodi",
+    "name": "Kart Oodi",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-kart-oodi.glb",
+    "bytes": 230984
+  },
+  {
+    "id": "kenney-car-kart-ooli",
+    "name": "Kart Ooli",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-kart-ooli.glb",
+    "bytes": 233380
+  },
+  {
+    "id": "kenney-car-kart-oopi",
+    "name": "Kart Oopi",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-kart-oopi.glb",
+    "bytes": 236196
+  },
+  {
+    "id": "kenney-car-kart-oozi",
+    "name": "Kart Oozi",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-kart-oozi.glb",
+    "bytes": 240776
+  },
+  {
+    "id": "kenney-car-police",
+    "name": "Police",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-police.glb",
+    "bytes": 195336
+  },
+  {
+    "id": "kenney-car-race-future",
+    "name": "Race Future",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-race-future.glb",
+    "bytes": 173164
+  },
+  {
+    "id": "kenney-car-race",
+    "name": "Race",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-race.glb",
+    "bytes": 167272
+  },
+  {
+    "id": "kenney-car-sedan-sports",
+    "name": "Sedan Sports",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-sedan-sports.glb",
+    "bytes": 177676
+  },
+  {
+    "id": "kenney-car-sedan",
+    "name": "Sedan",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-sedan.glb",
+    "bytes": 172216
+  },
+  {
+    "id": "kenney-car-suv-luxury",
+    "name": "Suv Luxury",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-suv-luxury.glb",
+    "bytes": 175908
+  },
+  {
+    "id": "kenney-car-suv",
+    "name": "Suv",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-suv.glb",
+    "bytes": 207572
+  },
+  {
+    "id": "kenney-car-taxi",
+    "name": "Taxi",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-taxi.glb",
+    "bytes": 175608
+  },
+  {
+    "id": "kenney-car-tractor-police",
+    "name": "Tractor Police",
+    "category": "Công trình",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-tractor-police.glb",
+    "bytes": 196308
+  },
+  {
+    "id": "kenney-car-tractor-shovel",
+    "name": "Tractor Shovel",
+    "category": "Công trình",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-tractor-shovel.glb",
+    "bytes": 222584
+  },
+  {
+    "id": "kenney-car-tractor",
+    "name": "Tractor",
+    "category": "Công trình",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-tractor.glb",
+    "bytes": 175960
+  },
+  {
+    "id": "kenney-car-truck-flat",
+    "name": "Truck Flat",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-truck-flat.glb",
+    "bytes": 207424
+  },
+  {
+    "id": "kenney-car-truck",
+    "name": "Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-truck.glb",
+    "bytes": 176360
+  },
+  {
+    "id": "kenney-car-van",
+    "name": "Van",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-car",
+    "triangles": 0,
+    "file": "kenney-car-van.glb",
+    "bytes": 175664
+  },
+  {
+    "id": "kenney-pirate-boat-row-large",
+    "name": "Boat Row Large",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-boat-row-large.glb",
+    "bytes": 15972
+  },
+  {
+    "id": "kenney-pirate-boat-row-small",
+    "name": "Boat Row Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-boat-row-small.glb",
+    "bytes": 17616
+  },
+  {
+    "id": "kenney-pirate-ship-ghost",
+    "name": "Ship Ghost",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-ghost.glb",
+    "bytes": 155692
+  },
+  {
+    "id": "kenney-pirate-ship-large",
+    "name": "Ship Large",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-large.glb",
+    "bytes": 155792
+  },
+  {
+    "id": "kenney-pirate-ship-medium",
+    "name": "Ship Medium",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-medium.glb",
+    "bytes": 144944
+  },
+  {
+    "id": "kenney-pirate-ship-pirate-large",
+    "name": "Ship Pirate Large",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-pirate-large.glb",
+    "bytes": 177216
+  },
+  {
+    "id": "kenney-pirate-ship-pirate-medium",
+    "name": "Ship Pirate Medium",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-pirate-medium.glb",
+    "bytes": 166388
+  },
+  {
+    "id": "kenney-pirate-ship-pirate-small",
+    "name": "Ship Pirate Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-pirate-small.glb",
+    "bytes": 131464
+  },
+  {
+    "id": "kenney-pirate-ship-small",
+    "name": "Ship Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-pirate",
+    "triangles": 0,
+    "file": "kenney-pirate-ship-small.glb",
+    "bytes": 116440
+  },
+  {
+    "id": "kenney-racing-racecargreen",
+    "name": "Racecargreen",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-racing",
+    "triangles": 0,
+    "file": "kenney-racing-racecargreen.glb",
+    "bytes": 106068
+  },
+  {
+    "id": "kenney-racing-racecarorange",
+    "name": "Racecarorange",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-racing",
+    "triangles": 0,
+    "file": "kenney-racing-racecarorange.glb",
+    "bytes": 106068
+  },
+  {
+    "id": "kenney-racing-racecarred",
+    "name": "Racecarred",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-racing",
+    "triangles": 0,
+    "file": "kenney-racing-racecarred.glb",
+    "bytes": 106064
+  },
+  {
+    "id": "kenney-racing-racecarwhite",
+    "name": "Racecarwhite",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-racing",
+    "triangles": 0,
+    "file": "kenney-racing-racecarwhite.glb",
+    "bytes": 105864
+  },
+  {
+    "id": "kenney-space-craft-cargoa",
+    "name": "Craft Cargoa",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-cargoa.glb",
+    "bytes": 18964
+  },
+  {
+    "id": "kenney-space-craft-cargob",
+    "name": "Craft Cargob",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-cargob.glb",
+    "bytes": 26308
+  },
+  {
+    "id": "kenney-space-craft-miner",
+    "name": "Craft Miner",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-miner.glb",
+    "bytes": 26672
+  },
+  {
+    "id": "kenney-space-craft-racer",
+    "name": "Craft Racer",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-racer.glb",
+    "bytes": 19228
+  },
+  {
+    "id": "kenney-space-craft-speedera",
+    "name": "Craft Speedera",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-speedera.glb",
+    "bytes": 20496
+  },
+  {
+    "id": "kenney-space-craft-speederb",
+    "name": "Craft Speederb",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-speederb.glb",
+    "bytes": 19140
+  },
+  {
+    "id": "kenney-space-craft-speederc",
+    "name": "Craft Speederc",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-speederc.glb",
+    "bytes": 20528
+  },
+  {
+    "id": "kenney-space-craft-speederd",
+    "name": "Craft Speederd",
+    "category": "Tàu thuyền",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-craft-speederd.glb",
+    "bytes": 22876
+  },
+  {
+    "id": "kenney-space-monorail-trainbox",
+    "name": "Monorail Trainbox",
+    "category": "Tàu hỏa",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-monorail-trainbox.glb",
+    "bytes": 7860
+  },
+  {
+    "id": "kenney-space-monorail-traincargo",
+    "name": "Monorail Traincargo",
+    "category": "Tàu hỏa",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-monorail-traincargo.glb",
+    "bytes": 51296
+  },
+  {
+    "id": "kenney-space-monorail-trainend",
+    "name": "Monorail Trainend",
+    "category": "Tàu hỏa",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-monorail-trainend.glb",
+    "bytes": 13356
+  },
+  {
+    "id": "kenney-space-monorail-trainflat",
+    "name": "Monorail Trainflat",
+    "category": "Tàu hỏa",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-monorail-trainflat.glb",
+    "bytes": 7544
+  },
+  {
+    "id": "kenney-space-monorail-trainfront",
+    "name": "Monorail Trainfront",
+    "category": "Tàu hỏa",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-monorail-trainfront.glb",
+    "bytes": 17128
+  },
+  {
+    "id": "kenney-space-monorail-trainpassenger",
+    "name": "Monorail Trainpassenger",
+    "category": "Tàu hỏa",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-monorail-trainpassenger.glb",
+    "bytes": 12464
+  },
+  {
+    "id": "kenney-space-rover",
+    "name": "Rover",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "kenney-space",
+    "triangles": 0,
+    "file": "kenney-space-rover.glb",
+    "bytes": 13384
+  },
+  {
+    "id": "kenney-toy-car-vehicle-drag-racer",
+    "name": "Vehicle Drag Racer",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-drag-racer.glb",
+    "bytes": 104636
+  },
+  {
+    "id": "kenney-toy-car-vehicle-monster-truck",
+    "name": "Vehicle Monster Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-monster-truck.glb",
+    "bytes": 121628
+  },
+  {
+    "id": "kenney-toy-car-vehicle-racer-low",
+    "name": "Vehicle Racer Low",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-racer-low.glb",
+    "bytes": 103808
+  },
+  {
+    "id": "kenney-toy-car-vehicle-racer",
+    "name": "Vehicle Racer",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-racer.glb",
+    "bytes": 104328
+  },
+  {
+    "id": "kenney-toy-car-vehicle-speedster",
+    "name": "Vehicle Speedster",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-speedster.glb",
+    "bytes": 103636
+  },
+  {
+    "id": "kenney-toy-car-vehicle-suv",
+    "name": "Vehicle Suv",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-suv.glb",
+    "bytes": 106724
+  },
+  {
+    "id": "kenney-toy-car-vehicle-truck",
+    "name": "Vehicle Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-truck.glb",
+    "bytes": 103488
+  },
+  {
+    "id": "kenney-toy-car-vehicle-vintage-racer",
+    "name": "Vehicle Vintage Racer",
+    "category": "Cổ điển & Khác",
+    "kit": "kenney-toy-car",
+    "triangles": 0,
+    "file": "kenney-toy-car-vehicle-vintage-racer.glb",
+    "bytes": 102156
+  },
+  {
+    "id": "kenney-train-train-carriage-box",
+    "name": "Train Carriage Box",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-box.glb",
+    "bytes": 98768
+  },
+  {
+    "id": "kenney-train-train-carriage-coal",
+    "name": "Train Carriage Coal",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-coal.glb",
+    "bytes": 110244
+  },
+  {
+    "id": "kenney-train-train-carriage-container-blue",
+    "name": "Train Carriage Container Blue",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-container-blue.glb",
+    "bytes": 116192
+  },
+  {
+    "id": "kenney-train-train-carriage-container-green",
+    "name": "Train Carriage Container Green",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-container-green.glb",
+    "bytes": 116196
+  },
+  {
+    "id": "kenney-train-train-carriage-container-red",
+    "name": "Train Carriage Container Red",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-container-red.glb",
+    "bytes": 116192
+  },
+  {
+    "id": "kenney-train-train-carriage-dirt",
+    "name": "Train Carriage Dirt",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-dirt.glb",
+    "bytes": 110244
+  },
+  {
+    "id": "kenney-train-train-carriage-flatbed-wood",
+    "name": "Train Carriage Flatbed Wood",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-flatbed-wood.glb",
+    "bytes": 103004
+  },
+  {
+    "id": "kenney-train-train-carriage-flatbed",
+    "name": "Train Carriage Flatbed",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-flatbed.glb",
+    "bytes": 100148
+  },
+  {
+    "id": "kenney-train-train-carriage-lumber",
+    "name": "Train Carriage Lumber",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-lumber.glb",
+    "bytes": 110308
+  },
+  {
+    "id": "kenney-train-train-carriage-tank-large",
+    "name": "Train Carriage Tank Large",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-tank-large.glb",
+    "bytes": 106772
+  },
+  {
+    "id": "kenney-train-train-carriage-tank",
+    "name": "Train Carriage Tank",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-tank.glb",
+    "bytes": 106752
+  },
+  {
+    "id": "kenney-train-train-carriage-wood",
+    "name": "Train Carriage Wood",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-carriage-wood.glb",
+    "bytes": 105368
+  },
+  {
+    "id": "kenney-train-train-connector",
+    "name": "Train Connector",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-connector.glb",
+    "bytes": 4940
+  },
+  {
+    "id": "kenney-train-train-diesel-a",
+    "name": "Train Diesel A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-diesel-a.glb",
+    "bytes": 156432
+  },
+  {
+    "id": "kenney-train-train-diesel-b",
+    "name": "Train Diesel B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-diesel-b.glb",
+    "bytes": 114744
+  },
+  {
+    "id": "kenney-train-train-diesel-box-a",
+    "name": "Train Diesel Box A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-diesel-box-a.glb",
+    "bytes": 156056
+  },
+  {
+    "id": "kenney-train-train-diesel-box-b",
+    "name": "Train Diesel Box B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-diesel-box-b.glb",
+    "bytes": 113124
+  },
+  {
+    "id": "kenney-train-train-diesel-box-c",
+    "name": "Train Diesel Box C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-diesel-box-c.glb",
+    "bytes": 135900
+  },
+  {
+    "id": "kenney-train-train-diesel-c",
+    "name": "Train Diesel C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-diesel-c.glb",
+    "bytes": 116200
+  },
+  {
+    "id": "kenney-train-train-electric-bullet-a",
+    "name": "Train Electric Bullet A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-bullet-a.glb",
+    "bytes": 114608
+  },
+  {
+    "id": "kenney-train-train-electric-bullet-b",
+    "name": "Train Electric Bullet B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-bullet-b.glb",
+    "bytes": 125828
+  },
+  {
+    "id": "kenney-train-train-electric-bullet-c",
+    "name": "Train Electric Bullet C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-bullet-c.glb",
+    "bytes": 103920
+  },
+  {
+    "id": "kenney-train-train-electric-city-a",
+    "name": "Train Electric City A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-city-a.glb",
+    "bytes": 104168
+  },
+  {
+    "id": "kenney-train-train-electric-city-b",
+    "name": "Train Electric City B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-city-b.glb",
+    "bytes": 135720
+  },
+  {
+    "id": "kenney-train-train-electric-city-c",
+    "name": "Train Electric City C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-city-c.glb",
+    "bytes": 121344
+  },
+  {
+    "id": "kenney-train-train-electric-double-a",
+    "name": "Train Electric Double A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-double-a.glb",
+    "bytes": 134184
+  },
+  {
+    "id": "kenney-train-train-electric-double-b",
+    "name": "Train Electric Double B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-double-b.glb",
+    "bytes": 134260
+  },
+  {
+    "id": "kenney-train-train-electric-double-c",
+    "name": "Train Electric Double C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-double-c.glb",
+    "bytes": 116932
+  },
+  {
+    "id": "kenney-train-train-electric-square-a",
+    "name": "Train Electric Square A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-square-a.glb",
+    "bytes": 145944
+  },
+  {
+    "id": "kenney-train-train-electric-square-b",
+    "name": "Train Electric Square B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-square-b.glb",
+    "bytes": 128948
+  },
+  {
+    "id": "kenney-train-train-electric-square-c",
+    "name": "Train Electric Square C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-square-c.glb",
+    "bytes": 124004
+  },
+  {
+    "id": "kenney-train-train-electric-subway-a",
+    "name": "Train Electric Subway A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-subway-a.glb",
+    "bytes": 139896
+  },
+  {
+    "id": "kenney-train-train-electric-subway-b",
+    "name": "Train Electric Subway B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-subway-b.glb",
+    "bytes": 119664
+  },
+  {
+    "id": "kenney-train-train-electric-subway-c",
+    "name": "Train Electric Subway C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-electric-subway-c.glb",
+    "bytes": 140064
+  },
+  {
+    "id": "kenney-train-train-locomotive-a",
+    "name": "Train Locomotive A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-locomotive-a.glb",
+    "bytes": 154620
+  },
+  {
+    "id": "kenney-train-train-locomotive-b",
+    "name": "Train Locomotive B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-locomotive-b.glb",
+    "bytes": 142648
+  },
+  {
+    "id": "kenney-train-train-locomotive-c",
+    "name": "Train Locomotive C",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-locomotive-c.glb",
+    "bytes": 157420
+  },
+  {
+    "id": "kenney-train-train-locomotive-passenger-a",
+    "name": "Train Locomotive Passenger A",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-locomotive-passenger-a.glb",
+    "bytes": 119852
+  },
+  {
+    "id": "kenney-train-train-locomotive-passenger-b",
+    "name": "Train Locomotive Passenger B",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-locomotive-passenger-b.glb",
+    "bytes": 129056
+  },
+  {
+    "id": "kenney-train-train-tram-classic",
+    "name": "Train Tram Classic",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-tram-classic.glb",
+    "bytes": 143536
+  },
+  {
+    "id": "kenney-train-train-tram-modern",
+    "name": "Train Tram Modern",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-tram-modern.glb",
+    "bytes": 135128
+  },
+  {
+    "id": "kenney-train-train-tram-round",
+    "name": "Train Tram Round",
+    "category": "Tàu hỏa",
+    "kit": "kenney-train",
+    "triangles": 0,
+    "file": "kenney-train-train-tram-round.glb",
+    "bytes": 176932
+  },
+  {
+    "id": "kenney-watercraft-boat-fan",
+    "name": "Boat Fan",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-fan.glb",
+    "bytes": 31172
+  },
+  {
+    "id": "kenney-watercraft-boat-fishing-small",
+    "name": "Boat Fishing Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-fishing-small.glb",
+    "bytes": 22948
+  },
+  {
+    "id": "kenney-watercraft-boat-house-a",
+    "name": "Boat House A",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-house-a.glb",
+    "bytes": 38416
+  },
+  {
+    "id": "kenney-watercraft-boat-house-b",
+    "name": "Boat House B",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-house-b.glb",
+    "bytes": 36316
+  },
+  {
+    "id": "kenney-watercraft-boat-house-c",
+    "name": "Boat House C",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-house-c.glb",
+    "bytes": 40780
+  },
+  {
+    "id": "kenney-watercraft-boat-house-d",
+    "name": "Boat House D",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-house-d.glb",
+    "bytes": 48676
+  },
+  {
+    "id": "kenney-watercraft-boat-row-large",
+    "name": "Boat Row Large",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-row-large.glb",
+    "bytes": 15988
+  },
+  {
+    "id": "kenney-watercraft-boat-row-small",
+    "name": "Boat Row Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-row-small.glb",
+    "bytes": 17636
+  },
+  {
+    "id": "kenney-watercraft-boat-sail-a",
+    "name": "Boat Sail A",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-sail-a.glb",
+    "bytes": 35276
+  },
+  {
+    "id": "kenney-watercraft-boat-sail-b",
+    "name": "Boat Sail B",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-sail-b.glb",
+    "bytes": 38156
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-a",
+    "name": "Boat Speed A",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-a.glb",
+    "bytes": 16520
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-b",
+    "name": "Boat Speed B",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-b.glb",
+    "bytes": 15800
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-c",
+    "name": "Boat Speed C",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-c.glb",
+    "bytes": 16396
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-d",
+    "name": "Boat Speed D",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-d.glb",
+    "bytes": 23536
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-e",
+    "name": "Boat Speed E",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-e.glb",
+    "bytes": 25116
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-f",
+    "name": "Boat Speed F",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-f.glb",
+    "bytes": 22284
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-g",
+    "name": "Boat Speed G",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-g.glb",
+    "bytes": 14168
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-h",
+    "name": "Boat Speed H",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-h.glb",
+    "bytes": 19816
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-i",
+    "name": "Boat Speed I",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-i.glb",
+    "bytes": 14992
+  },
+  {
+    "id": "kenney-watercraft-boat-speed-j",
+    "name": "Boat Speed J",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-speed-j.glb",
+    "bytes": 20572
+  },
+  {
+    "id": "kenney-watercraft-boat-tow-a",
+    "name": "Boat Tow A",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-tow-a.glb",
+    "bytes": 50924
+  },
+  {
+    "id": "kenney-watercraft-boat-tow-b",
+    "name": "Boat Tow B",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-tow-b.glb",
+    "bytes": 51476
+  },
+  {
+    "id": "kenney-watercraft-boat-tug-a",
+    "name": "Boat Tug A",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-tug-a.glb",
+    "bytes": 41036
+  },
+  {
+    "id": "kenney-watercraft-boat-tug-b",
+    "name": "Boat Tug B",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-tug-b.glb",
+    "bytes": 33524
+  },
+  {
+    "id": "kenney-watercraft-boat-tug-c",
+    "name": "Boat Tug C",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-boat-tug-c.glb",
+    "bytes": 18844
+  },
+  {
+    "id": "kenney-watercraft-ship-cargo-a",
+    "name": "Ship Cargo A",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-cargo-a.glb",
+    "bytes": 98052
+  },
+  {
+    "id": "kenney-watercraft-ship-cargo-b",
+    "name": "Ship Cargo B",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-cargo-b.glb",
+    "bytes": 79844
+  },
+  {
+    "id": "kenney-watercraft-ship-cargo-c",
+    "name": "Ship Cargo C",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-cargo-c.glb",
+    "bytes": 31600
+  },
+  {
+    "id": "kenney-watercraft-ship-large",
+    "name": "Ship Large",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-large.glb",
+    "bytes": 155808
+  },
+  {
+    "id": "kenney-watercraft-ship-ocean-liner-small",
+    "name": "Ship Ocean Liner Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-ocean-liner-small.glb",
+    "bytes": 145708
+  },
+  {
+    "id": "kenney-watercraft-ship-ocean-liner",
+    "name": "Ship Ocean Liner",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-ocean-liner.glb",
+    "bytes": 228268
+  },
+  {
+    "id": "kenney-watercraft-ship-small-ghost",
+    "name": "Ship Small Ghost",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-small-ghost.glb",
+    "bytes": 155732
+  },
+  {
+    "id": "kenney-watercraft-ship-small",
+    "name": "Ship Small",
+    "category": "Tàu thuyền",
+    "kit": "kenney-watercraft",
+    "triangles": 0,
+    "file": "kenney-watercraft-ship-small.glb",
+    "bytes": 144956
+  },
+  {
+    "id": "quat-cute-fish-pack-boat",
+    "name": "Boat",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-cute_fish_pack",
+    "triangles": 0,
+    "file": "quat-cute-fish-pack-boat.glb",
+    "bytes": 13720
+  },
+  {
+    "id": "quat-cyberpunk-pack-tank",
+    "name": "Tank",
+    "category": "Ô tô & Xe tải",
+    "kit": "quaternius-cyberpunk_pack",
+    "triangles": 0,
+    "file": "quat-cyberpunk-pack-tank.glb",
+    "bytes": 60052
+  },
+  {
+    "id": "quat-medieval-village-pack-cart",
+    "name": "Cart",
+    "category": "Cổ điển & Khác",
+    "kit": "quaternius-medieval_village_pack",
+    "triangles": 0,
+    "file": "quat-medieval-village-pack-cart.glb",
+    "bytes": 108660
+  },
+  {
+    "id": "quat-ships-pack-boat",
+    "name": "Boat",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-ships_pack",
+    "triangles": 0,
+    "file": "quat-ships-pack-boat.glb",
+    "bytes": 11828
+  },
+  {
+    "id": "quat-ships-pack-boatwsail",
+    "name": "BoatWSail",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-ships_pack",
+    "triangles": 0,
+    "file": "quat-ships-pack-boatwsail.glb",
+    "bytes": 58132
+  },
+  {
+    "id": "quat-ships-pack-cruiseship",
+    "name": "CruiseShip",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-ships_pack",
+    "triangles": 0,
+    "file": "quat-ships-pack-cruiseship.glb",
+    "bytes": 61856
+  },
+  {
+    "id": "quat-ships-pack-lifeboat",
+    "name": "Lifeboat",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-ships_pack",
+    "triangles": 0,
+    "file": "quat-ships-pack-lifeboat.glb",
+    "bytes": 37112
+  },
+  {
+    "id": "quat-ships-pack-sail-ship",
+    "name": "Sail Ship",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-ships_pack",
+    "triangles": 0,
+    "file": "quat-ships-pack-sail-ship.glb",
+    "bytes": 214464
+  },
+  {
+    "id": "quat-ships-pack-viking-boat",
+    "name": "Viking Boat",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-ships_pack",
+    "triangles": 0,
+    "file": "quat-ships-pack-viking-boat.glb",
+    "bytes": 95164
+  },
+  {
+    "id": "quat-spaceships-pack-bob",
+    "name": "Bob",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-bob.glb",
+    "bytes": 2788480
+  },
+  {
+    "id": "quat-spaceships-pack-challenger",
+    "name": "Challenger",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-challenger.glb",
+    "bytes": 3576344
+  },
+  {
+    "id": "quat-spaceships-pack-dispatcher",
+    "name": "Dispatcher",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-dispatcher.glb",
+    "bytes": 2373424
+  },
+  {
+    "id": "quat-spaceships-pack-executioner",
+    "name": "Executioner",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-executioner.glb",
+    "bytes": 3229848
+  },
+  {
+    "id": "quat-spaceships-pack-imperial",
+    "name": "Imperial",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-imperial.glb",
+    "bytes": 3419280
+  },
+  {
+    "id": "quat-spaceships-pack-insurgent",
+    "name": "Insurgent",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-insurgent.glb",
+    "bytes": 2460520
+  },
+  {
+    "id": "quat-spaceships-pack-omen",
+    "name": "Omen",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-omen.glb",
+    "bytes": 3316328
+  },
+  {
+    "id": "quat-spaceships-pack-pancake",
+    "name": "Pancake",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-pancake.glb",
+    "bytes": 3502208
+  },
+  {
+    "id": "quat-spaceships-pack-spitfire",
+    "name": "Spitfire",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-spitfire.glb",
+    "bytes": 3536656
+  },
+  {
+    "id": "quat-spaceships-pack-striker",
+    "name": "Striker",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-striker.glb",
+    "bytes": 2027640
+  },
+  {
+    "id": "quat-spaceships-pack-zenith",
+    "name": "Zenith",
+    "category": "Tàu thuyền",
+    "kit": "quaternius-spaceships_pack",
+    "triangles": 0,
+    "file": "quat-spaceships-pack-zenith.glb",
+    "bytes": 3456952
+  },
+  {
+    "id": "quat-tank-pack-tank",
+    "name": "Tank",
+    "category": "Ô tô & Xe tải",
+    "kit": "quaternius-tank_pack",
+    "triangles": 0,
+    "file": "quat-tank-pack-tank.glb",
+    "bytes": 836728
+  },
+  {
+    "id": "quat-tank-pack-tank2",
+    "name": "Tank2",
+    "category": "Cổ điển & Khác",
+    "kit": "quaternius-tank_pack",
+    "triangles": 0,
+    "file": "quat-tank-pack-tank2.glb",
+    "bytes": 912836
+  },
+  {
+    "id": "quat-tank-pack-tank3",
+    "name": "Tank3",
+    "category": "Cổ điển & Khác",
+    "kit": "quaternius-tank_pack",
+    "triangles": 0,
+    "file": "quat-tank-pack-tank3.glb",
+    "bytes": 890776
+  },
+  {
+    "id": "quat-tank-pack-tank4",
+    "name": "Tank4",
+    "category": "Cổ điển & Khác",
+    "kit": "quaternius-tank_pack",
+    "triangles": 0,
+    "file": "quat-tank-pack-tank4.glb",
+    "bytes": 1100388
+  },
+  {
+    "id": "quat-ultimate-space-pack-mech-barbarathebee-transformed",
+    "name": "Mech BarbaraTheBee",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-mech-barbarathebee-transformed.glb",
+    "bytes": 183332
+  },
+  {
+    "id": "quat-ultimate-space-pack-mech-fernandotheflamingo-transformed",
+    "name": "Mech FernandoTheFlamingo",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-mech-fernandotheflamingo-transformed.glb",
+    "bytes": 175568
+  },
+  {
+    "id": "quat-ultimate-space-pack-mech-finnthefrog-transformed",
+    "name": "Mech FinnTheFrog",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-mech-finnthefrog-transformed.glb",
+    "bytes": 185608
+  },
+  {
+    "id": "quat-ultimate-space-pack-mech-raetheredpanda-transformed",
+    "name": "Mech RaeTheRedPanda",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-mech-raetheredpanda-transformed.glb",
+    "bytes": 175872
+  },
+  {
+    "id": "quat-ultimate-space-pack-rover-1-transformed",
+    "name": "Rover 1",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-rover-1-transformed.glb",
+    "bytes": 28696
+  },
+  {
+    "id": "quat-ultimate-space-pack-rover-2-transformed",
+    "name": "Rover 2",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-rover-2-transformed.glb",
+    "bytes": 31152
+  },
+  {
+    "id": "quat-ultimate-space-pack-rover-round-transformed",
+    "name": "Rover Round",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-rover-round-transformed.glb",
+    "bytes": 28816
+  },
+  {
+    "id": "quat-ultimate-space-pack-spaceship-barbarathebee-transformed",
+    "name": "Spaceship BarbaraTheBee",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-spaceship-barbarathebee-transformed.glb",
+    "bytes": 24588
+  },
+  {
+    "id": "quat-ultimate-space-pack-spaceship-fernandotheflamingo-transformed",
+    "name": "Spaceship FernandoTheFlamingo",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-spaceship-fernandotheflamingo-transformed.glb",
+    "bytes": 13336
+  },
+  {
+    "id": "quat-ultimate-space-pack-spaceship-finnthefrog-transformed",
+    "name": "Spaceship FinnTheFrog",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-spaceship-finnthefrog-transformed.glb",
+    "bytes": 16992
+  },
+  {
+    "id": "quat-ultimate-space-pack-spaceship-raetheredpanda-transformed",
+    "name": "Spaceship RaeTheRedPanda",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "quaternius-ultimate_space_pack",
+    "triangles": 0,
+    "file": "quat-ultimate-space-pack-spaceship-raetheredpanda-transformed.glb",
+    "bytes": 10444
+  },
+  {
+    "id": "sim-sim-models-pack1-id-airasia-a320",
+    "name": "Id Airasia A320",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-airasia-a320.glb",
+    "bytes": 1599292
+  },
+  {
+    "id": "sim-sim-models-pack1-id-ambulans",
+    "name": "Id Ambulans",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-ambulans.glb",
+    "bytes": 166964
+  },
+  {
+    "id": "sim-sim-models-pack1-id-angkot-dki",
+    "name": "Id Angkot Dki",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-angkot-dki.glb",
+    "bytes": 1164132
+  },
+  {
+    "id": "sim-sim-models-pack1-id-bajaj-bensin",
+    "name": "Id Bajaj Bensin",
+    "category": "Xe máy & Xe đạp",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-bajaj-bensin.glb",
+    "bytes": 756364
+  },
+  {
+    "id": "sim-sim-models-pack1-id-bus-ecolin",
+    "name": "Id Bus Ecolin",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-bus-ecolin.glb",
+    "bytes": 515544
+  },
+  {
+    "id": "sim-sim-models-pack1-id-garuda-a300",
+    "name": "Id Garuda A300",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-garuda-a300.glb",
+    "bytes": 116764
+  },
+  {
+    "id": "sim-sim-models-pack1-id-honda-vario",
+    "name": "Id Honda Vario",
+    "category": "Xe máy & Xe đạp",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-honda-vario.glb",
+    "bytes": 216252
+  },
+  {
+    "id": "sim-sim-models-pack1-id-jetbus",
+    "name": "Id Jetbus",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-jetbus.glb",
+    "bytes": 717796
+  },
+  {
+    "id": "sim-sim-models-pack1-id-jukung-cadik",
+    "name": "Id Jukung Cadik",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-jukung-cadik.glb",
+    "bytes": 216520
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kai-bb201",
+    "name": "Id Kai Bb201",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kai-bb201.glb",
+    "bytes": 1762132
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kai-cc201",
+    "name": "Id Kai Cc201",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kai-cc201.glb",
+    "bytes": 2058920
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kai-cc202",
+    "name": "Id Kai Cc202",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kai-cc202.glb",
+    "bytes": 1684472
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kijang-innova",
+    "name": "Id Kijang Innova",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kijang-innova.glb",
+    "bytes": 580564
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kri-bung-tomo",
+    "name": "Id Kri Bung Tomo",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kri-bung-tomo.glb",
+    "bytes": 213696
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kri-golok",
+    "name": "Id Kri Golok",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kri-golok.glb",
+    "bytes": 65152
+  },
+  {
+    "id": "sim-sim-models-pack1-id-kri-martadinata",
+    "name": "Id Kri Martadinata",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-kri-martadinata.glb",
+    "bytes": 219068
+  },
+  {
+    "id": "sim-sim-models-pack1-id-lion-737max",
+    "name": "Id Lion 737max",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-lion-737max.glb",
+    "bytes": 166608
+  },
+  {
+    "id": "sim-sim-models-pack1-id-mobil-polisi",
+    "name": "Id Mobil Polisi",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-mobil-polisi.glb",
+    "bytes": 68892
+  },
+  {
+    "id": "sim-sim-models-pack1-id-pindad-komodo",
+    "name": "Id Pindad Komodo",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-pindad-komodo.glb",
+    "bytes": 161056
+  },
+  {
+    "id": "sim-sim-models-pack1-id-pinisi",
+    "name": "Id Pinisi",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-pinisi.glb",
+    "bytes": 1091576
+  },
+  {
+    "id": "sim-sim-models-pack1-id-ptdi-n219",
+    "name": "Id Ptdi N219",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-ptdi-n219.glb",
+    "bytes": 719320
+  },
+  {
+    "id": "sim-sim-models-pack1-id-ri1-737",
+    "name": "Id Ri1 737",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-ri1-737.glb",
+    "bytes": 1182812
+  },
+  {
+    "id": "sim-sim-models-pack1-id-supra-x125",
+    "name": "Id Supra X125",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-supra-x125.glb",
+    "bytes": 483240
+  },
+  {
+    "id": "sim-sim-models-pack1-id-taksi-bluebird",
+    "name": "Id Taksi Bluebird",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-taksi-bluebird.glb",
+    "bytes": 47604
+  },
+  {
+    "id": "sim-sim-models-pack1-id-tank-harimau",
+    "name": "Id Tank Harimau",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-tank-harimau.glb",
+    "bytes": 213100
+  },
+  {
+    "id": "sim-sim-models-pack1-id-tniau-c130j",
+    "name": "Id Tniau C130j",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-tniau-c130j.glb",
+    "bytes": 123308
+  },
+  {
+    "id": "sim-sim-models-pack1-id-toyota-avanza",
+    "name": "Id Toyota Avanza",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-toyota-avanza.glb",
+    "bytes": 427744
+  },
+  {
+    "id": "sim-sim-models-pack1-id-transjakarta",
+    "name": "Id Transjakarta",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-transjakarta.glb",
+    "bytes": 87044
+  },
+  {
+    "id": "sim-sim-models-pack1-id-truk-pertamina",
+    "name": "Id Truk Pertamina",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-truk-pertamina.glb",
+    "bytes": 165292
+  },
+  {
+    "id": "sim-sim-models-pack1-id-wings-atr72",
+    "name": "Id Wings Atr72",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack1",
+    "triangles": 0,
+    "file": "sim-sim-models-pack1-id-wings-atr72.glb",
+    "bytes": 113476
+  },
+  {
+    "id": "sim-sim-models-pack2-audi-q7-2015",
+    "name": "Audi Q7 2015",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-audi-q7-2015.glb",
+    "bytes": 220696
+  },
+  {
+    "id": "sim-sim-models-pack2-audi-tt-2014-roadster",
+    "name": "Audi Tt 2014 Roadster",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-audi-tt-2014-roadster.glb",
+    "bytes": 204420
+  },
+  {
+    "id": "sim-sim-models-pack2-bmw-x4-2014",
+    "name": "Bmw X4 2014",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-bmw-x4-2014.glb",
+    "bytes": 211452
+  },
+  {
+    "id": "sim-sim-models-pack2-cesium-drone",
+    "name": "Cesium Drone",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-cesium-drone.glb",
+    "bytes": 150496
+  },
+  {
+    "id": "sim-sim-models-pack2-cesium-ground-vehicle",
+    "name": "Cesium Ground Vehicle",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-cesium-ground-vehicle.glb",
+    "bytes": 1065192
+  },
+  {
+    "id": "sim-sim-models-pack2-dacia-duster-2010",
+    "name": "Dacia Duster 2010",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-dacia-duster-2010.glb",
+    "bytes": 228188
+  },
+  {
+    "id": "sim-sim-models-pack2-fiat-ducato-2014",
+    "name": "Fiat Ducato 2014",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-fiat-ducato-2014.glb",
+    "bytes": 197688
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-compact-2007",
+    "name": "Generic Compact 2007",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-compact-2007.glb",
+    "bytes": 156208
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-hatchback-2007",
+    "name": "Generic Hatchback 2007",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-hatchback-2007.glb",
+    "bytes": 161844
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-hatchback-2011",
+    "name": "Generic Hatchback 2011",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-hatchback-2011.glb",
+    "bytes": 176732
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-1990",
+    "name": "Generic Sedan 1990",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-1990.glb",
+    "bytes": 173016
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-1991",
+    "name": "Generic Sedan 1991",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-1991.glb",
+    "bytes": 136496
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-1994",
+    "name": "Generic Sedan 1994",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-1994.glb",
+    "bytes": 140216
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-1995",
+    "name": "Generic Sedan 1995",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-1995.glb",
+    "bytes": 133384
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-1998",
+    "name": "Generic Sedan 1998",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-1998.glb",
+    "bytes": 192692
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-1999",
+    "name": "Generic Sedan 1999",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-1999.glb",
+    "bytes": 174280
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-sedan-2003",
+    "name": "Generic Sedan 2003",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-sedan-2003.glb",
+    "bytes": 177464
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-suv-1965",
+    "name": "Generic Suv 1965",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-suv-1965.glb",
+    "bytes": 217336
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-van-1992",
+    "name": "Generic Van 1992",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-van-1992.glb",
+    "bytes": 169884
+  },
+  {
+    "id": "sim-sim-models-pack2-generic-wagon-1980",
+    "name": "Generic Wagon 1980",
+    "category": "Tàu hỏa",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-generic-wagon-1980.glb",
+    "bytes": 194748
+  },
+  {
+    "id": "sim-sim-models-pack2-gmc-hummer-2021",
+    "name": "Gmc Hummer 2021",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-gmc-hummer-2021.glb",
+    "bytes": 175840
+  },
+  {
+    "id": "sim-sim-models-pack2-honda-prelude-1983",
+    "name": "Honda Prelude 1983",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-honda-prelude-1983.glb",
+    "bytes": 179840
+  },
+  {
+    "id": "sim-sim-models-pack2-hyundai-ioniq-5-2022",
+    "name": "Hyundai Ioniq 5 2022",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-hyundai-ioniq-5-2022.glb",
+    "bytes": 248088
+  },
+  {
+    "id": "sim-sim-models-pack2-hyundai-tucson-2015",
+    "name": "Hyundai Tucson 2015",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-hyundai-tucson-2015.glb",
+    "bytes": 202440
+  },
+  {
+    "id": "sim-sim-models-pack2-iveco-daily-1982",
+    "name": "Iveco Daily 1982",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-iveco-daily-1982.glb",
+    "bytes": 176188
+  },
+  {
+    "id": "sim-sim-models-pack2-iveco-daily-2019",
+    "name": "Iveco Daily 2019",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-iveco-daily-2019.glb",
+    "bytes": 278160
+  },
+  {
+    "id": "sim-sim-models-pack2-mazda-titan-1992",
+    "name": "Mazda Titan 1992",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-mazda-titan-1992.glb",
+    "bytes": 181356
+  },
+  {
+    "id": "sim-sim-models-pack2-mercedes-g-class-2008",
+    "name": "Mercedes G Class 2008",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-mercedes-g-class-2008.glb",
+    "bytes": 145120
+  },
+  {
+    "id": "sim-sim-models-pack2-mercedes-sl65amg-2008-black",
+    "name": "Mercedes Sl65amg 2008 Black",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-mercedes-sl65amg-2008-black.glb",
+    "bytes": 114892
+  },
+  {
+    "id": "sim-sim-models-pack2-mercedes-sprinter-2006",
+    "name": "Mercedes Sprinter 2006",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-mercedes-sprinter-2006.glb",
+    "bytes": 227904
+  },
+  {
+    "id": "sim-sim-models-pack2-mini-countryman-2017",
+    "name": "Mini Countryman 2017",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-mini-countryman-2017.glb",
+    "bytes": 195892
+  },
+  {
+    "id": "sim-sim-models-pack2-mitsubishi-delica-1986",
+    "name": "Mitsubishi Delica 1986",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-mitsubishi-delica-1986.glb",
+    "bytes": 131440
+  },
+  {
+    "id": "sim-sim-models-pack2-nissan-350z-2003",
+    "name": "Nissan 350z 2003",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-nissan-350z-2003.glb",
+    "bytes": 156992
+  },
+  {
+    "id": "sim-sim-models-pack2-nissan-skyline-gtr-1989",
+    "name": "Nissan Skyline Gtr 1989",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-nissan-skyline-gtr-1989.glb",
+    "bytes": 159320
+  },
+  {
+    "id": "sim-sim-models-pack2-ph-tall-ship-large",
+    "name": "Ph Tall Ship Large",
+    "category": "Tàu thuyền",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-ph-tall-ship-large.glb",
+    "bytes": 1466212
+  },
+  {
+    "id": "sim-sim-models-pack2-ph-tall-ship-medium",
+    "name": "Ph Tall Ship Medium",
+    "category": "Tàu thuyền",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-ph-tall-ship-medium.glb",
+    "bytes": 1306024
+  },
+  {
+    "id": "sim-sim-models-pack2-sdr-f15",
+    "name": "Sdr F15",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-sdr-f15.glb",
+    "bytes": 73080
+  },
+  {
+    "id": "sim-sim-models-pack2-sdr-fire-truck",
+    "name": "Sdr Fire Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-sdr-fire-truck.glb",
+    "bytes": 120572
+  },
+  {
+    "id": "sim-sim-models-pack2-sdr-glider",
+    "name": "Sdr Glider",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-sdr-glider.glb",
+    "bytes": 245340
+  },
+  {
+    "id": "sim-sim-models-pack2-sdr-helicopter",
+    "name": "Sdr Helicopter",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-sdr-helicopter.glb",
+    "bytes": 89820
+  },
+  {
+    "id": "sim-sim-models-pack2-shacman-x6000-2019",
+    "name": "Shacman X6000 2019",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-shacman-x6000-2019.glb",
+    "bytes": 295020
+  },
+  {
+    "id": "sim-sim-models-pack2-tesla-model3-2017",
+    "name": "Tesla Model3 2017",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-tesla-model3-2017.glb",
+    "bytes": 370272
+  },
+  {
+    "id": "sim-sim-models-pack2-three-ferrari",
+    "name": "Three Ferrari",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-three-ferrari.glb",
+    "bytes": 1337032
+  },
+  {
+    "id": "sim-sim-models-pack2-toyota-corolla-2014",
+    "name": "Toyota Corolla 2014",
+    "category": "Ô tô & Xe tải",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-toyota-corolla-2014.glb",
+    "bytes": 303912
+  },
+  {
+    "id": "sim-sim-models-pack2-volvo-ex30-2024",
+    "name": "Volvo Ex30 2024",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-volvo-ex30-2024.glb",
+    "bytes": 348556
+  },
+  {
+    "id": "sim-sim-models-pack2-volvo-v60-polestar-2013",
+    "name": "Volvo V60 Polestar 2013",
+    "category": "Cổ điển & Khác",
+    "kit": "sim-models-pack2",
+    "triangles": 0,
+    "file": "sim-sim-models-pack2-volvo-v60-polestar-2013.glb",
+    "bytes": 289288
+  },
+  {
+    "id": "axis-aston-martin-vantage-roadster-www-vecarz-com",
+    "name": "Aston Martin Vantage Roadster",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-aston-martin-vantage-roadster-www-vecarz-com.glb",
+    "bytes": 12034828
+  },
+  {
+    "id": "axis-audi-r8",
+    "name": "Audi R8",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-audi-r8.glb",
+    "bytes": 3345044
+  },
+  {
+    "id": "axis-2021-bmw-m4-competition",
+    "name": "2021 Bmw M4 Competition",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2021-bmw-m4-competition.glb",
+    "bytes": 9946384
+  },
+  {
+    "id": "axis-bmw-i8-xs-2015-www-vecarz-com",
+    "name": "Bmw I8 Xs 2015",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-bmw-i8-xs-2015-www-vecarz-com.glb",
+    "bytes": 10575528
+  },
+  {
+    "id": "axis-bmw-m3-sedan-topaz-blue-car",
+    "name": "Bmw M3 Sedan Topaz Blue Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-bmw-m3-sedan-topaz-blue-car.glb",
+    "bytes": 49939492
+  },
+  {
+    "id": "axis-2016-chevrolet-camaro-ss",
+    "name": "2016 Chevrolet Camaro Ss",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2016-chevrolet-camaro-ss.glb",
+    "bytes": 8398984
+  },
+  {
+    "id": "axis-2020-chevrolet-corvette-c8-stingray-convertible",
+    "name": "2020 Chevrolet Corvette C8 Stingray Convertible",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2020-chevrolet-corvette-c8-stingray-convertible.glb",
+    "bytes": 20966440
+  },
+  {
+    "id": "axis-2016-ferrari-488-gtb",
+    "name": "2016 Ferrari 488 Gtb",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2016-ferrari-488-gtb.glb",
+    "bytes": 10335780
+  },
+  {
+    "id": "axis-2020-ferrari-f8-tributo",
+    "name": "2020 Ferrari F8 Tributo",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2020-ferrari-f8-tributo.glb",
+    "bytes": 13253356
+  },
+  {
+    "id": "axis-2018-dodge-challenger-srt-hellcat",
+    "name": "2018 Dodge Challenger Srt Hellcat",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2018-dodge-challenger-srt-hellcat.glb",
+    "bytes": 37431876
+  },
+  {
+    "id": "axis-2018-ford-f-150-raptor",
+    "name": "2018 Ford F 150 Raptor",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2018-ford-f-150-raptor.glb",
+    "bytes": 3724844
+  },
+  {
+    "id": "axis-ford-mustang-gt-convertible-1968",
+    "name": "Ford Mustang Gt Convertible 1968",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-ford-mustang-gt-convertible-1968.glb",
+    "bytes": 27532308
+  },
+  {
+    "id": "axis-custom-honda-civic-type-r-2024",
+    "name": "Custom Honda Civic Type R 2024",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-custom-honda-civic-type-r-2024.glb",
+    "bytes": 15613804
+  },
+  {
+    "id": "axis-honda-nsx-1990",
+    "name": "Honda Nsx 1990",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-honda-nsx-1990.glb",
+    "bytes": 6604608
+  },
+  {
+    "id": "axis-2015-hyundai-tucson",
+    "name": "2015 Hyundai Tucson",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2015-hyundai-tucson.glb",
+    "bytes": 1152688
+  },
+  {
+    "id": "axis-2021-hyundai-veloster-n",
+    "name": "2021 Hyundai Veloster N",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2021-hyundai-veloster-n.glb",
+    "bytes": 17999188
+  },
+  {
+    "id": "axis-hyundai-creta-2016",
+    "name": "Hyundai Creta 2016",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-hyundai-creta-2016.glb",
+    "bytes": 6345196
+  },
+  {
+    "id": "axis-hyundai-sonata-2009",
+    "name": "Hyundai Sonata 2009",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-hyundai-sonata-2009.glb",
+    "bytes": 37919652
+  },
+  {
+    "id": "axis-mazda-rx-7-car",
+    "name": "Mazda Rx 7 Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-mazda-rx-7-car.glb",
+    "bytes": 4514072
+  },
+  {
+    "id": "axis-subaru-impreza-wrx",
+    "name": "Subaru Impreza Wrx",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-subaru-impreza-wrx.glb",
+    "bytes": 3976032
+  },
+  {
+    "id": "axis-2019-lamborghini-huracan-gt-lbsilhouette",
+    "name": "2019 Lamborghini Huracan Gt Lbsilhouette",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2019-lamborghini-huracan-gt-lbsilhouette.glb",
+    "bytes": 16397388
+  },
+  {
+    "id": "axis-2020-lamborghini-aventador-svj-63-roadster",
+    "name": "2020 Lamborghini Aventador Svj 63 Roadster",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2020-lamborghini-aventador-svj-63-roadster.glb",
+    "bytes": 18591116
+  },
+  {
+    "id": "axis-maserati-granturismo-mc-stradale",
+    "name": "Maserati Granturismo Mc Stradale",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-maserati-granturismo-mc-stradale.glb",
+    "bytes": 16873512
+  },
+  {
+    "id": "axis-2017-mclaren-720s",
+    "name": "2017 Mclaren 720s",
+    "category": "Cổ điển & Khác",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2017-mclaren-720s.glb",
+    "bytes": 9276404
+  },
+  {
+    "id": "axis-low-poly-mercedes",
+    "name": "Low Poly Mercedes",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-low-poly-mercedes.glb",
+    "bytes": 2627424
+  },
+  {
+    "id": "axis-nissan-370z-z34",
+    "name": "Nissan 370z Z34",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-nissan-370z-z34.glb",
+    "bytes": 3712280
+  },
+  {
+    "id": "axis-2014-porsche-cayman-s-981",
+    "name": "2014 Porsche Cayman S 981",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2014-porsche-cayman-s-981.glb",
+    "bytes": 5556364
+  },
+  {
+    "id": "axis-2021-porsche-panamera-turbo-s-sport-turismo",
+    "name": "2021 Porsche Panamera Turbo S Sport Turismo",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-2021-porsche-panamera-turbo-s-sport-turismo.glb",
+    "bytes": 15698384
+  },
+  {
+    "id": "axis-porsche-taycan-turbo-s-project-cars-3",
+    "name": "Porsche Taycan Turbo S Project Cars 3",
+    "category": "Ô tô & Xe tải",
+    "kit": "axis-drive-cars",
+    "triangles": 0,
+    "file": "axis-porsche-taycan-turbo-s-project-cars-3.glb",
+    "bytes": 9995700
+  },
+  {
+    "id": "flight-a319",
+    "name": "Aircraft A319",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-a319.glb",
+    "bytes": 2182192
+  },
+  {
+    "id": "flight-a320",
+    "name": "Aircraft A320",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-a320.glb",
+    "bytes": 3892704
+  },
+  {
+    "id": "flight-a321",
+    "name": "Aircraft A321",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-a321.glb",
+    "bytes": 2764948
+  },
+  {
+    "id": "flight-320",
+    "name": "Aircraft 320",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-320.glb",
+    "bytes": 2618879
+  },
+  {
+    "id": "flight-dhc4",
+    "name": "Aircraft DHC4",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-dhc4.glb",
+    "bytes": 1763076
+  },
+  {
+    "id": "flight-dr40",
+    "name": "Aircraft DR40",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-dr40.glb",
+    "bytes": 1640232
+  },
+  {
+    "id": "flight-e145",
+    "name": "Aircraft E145",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-e145.glb",
+    "bytes": 1431196
+  },
+  {
+    "id": "flight-e170",
+    "name": "Aircraft E170",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-e170.glb",
+    "bytes": 3023912
+  },
+  {
+    "id": "flight-e190",
+    "name": "Aircraft E190",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-e190.glb",
+    "bytes": 3493372
+  },
+  {
+    "id": "flight-e75l",
+    "name": "Aircraft E75L",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-e75l.glb",
+    "bytes": 3190700
+  },
+  {
+    "id": "flight-ec35",
+    "name": "Aircraft EC35",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-ec35.glb",
+    "bytes": 2649944
+  },
+  {
+    "id": "flight-gazl",
+    "name": "Aircraft GAZL",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-gazl.glb",
+    "bytes": 4625308
+  },
+  {
+    "id": "flight-md11",
+    "name": "Aircraft MD11",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-md11.glb",
+    "bytes": 3482612
+  },
+  {
+    "id": "flight-p40",
+    "name": "Aircraft P40",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-p40.glb",
+    "bytes": 1665672
+  },
+  {
+    "id": "flight-pa18",
+    "name": "Aircraft PA18",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-pa18.glb",
+    "bytes": 2271176
+  },
+  {
+    "id": "flight-pa22",
+    "name": "Aircraft PA22",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-pa22.glb",
+    "bytes": 2106632
+  },
+  {
+    "id": "flight-pa28",
+    "name": "Aircraft PA28",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-pa28.glb",
+    "bytes": 1733012
+  },
+  {
+    "id": "flight-pa32",
+    "name": "Aircraft PA32",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-pa32.glb",
+    "bytes": 1225056
+  },
+  {
+    "id": "flight-paraglider",
+    "name": "Aircraft PARAGLIDER",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-paraglider.glb",
+    "bytes": 1832248
+  },
+  {
+    "id": "flight-pc12",
+    "name": "Aircraft PC12",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-pc12.glb",
+    "bytes": 1711140
+  },
+  {
+    "id": "flight-pc21",
+    "name": "Aircraft PC21",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-pc21.glb",
+    "bytes": 815244
+  },
+  {
+    "id": "flight-sr22",
+    "name": "Aircraft SR22",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-sr22.glb",
+    "bytes": 1616208
+  },
+  {
+    "id": "flight-t134",
+    "name": "Aircraft T134",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-t134.glb",
+    "bytes": 1196520
+  },
+  {
+    "id": "flight-ulac",
+    "name": "Aircraft ULAC",
+    "category": "Máy bay & Vũ trụ",
+    "kit": "flightairmap",
+    "triangles": 0,
+    "file": "flight-ulac.glb",
+    "bytes": 499266
+  },
+  {
+    "id": "cidade-barco-pesca",
+    "name": "Barco Pesca",
+    "category": "Tàu thuyền",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-barco-pesca.glb",
+    "bytes": 26824
+  },
+  {
+    "id": "cidade-ambulancia",
+    "name": "Ambulancia",
+    "category": "Cổ điển & Khác",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-ambulancia.glb",
+    "bytes": 40876
+  },
+  {
+    "id": "cidade-bicicleta",
+    "name": "Bicicleta",
+    "category": "Cổ điển & Khác",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-bicicleta.glb",
+    "bytes": 20916
+  },
+  {
+    "id": "cidade-caminhao",
+    "name": "Caminhao",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-caminhao.glb",
+    "bytes": 41708
+  },
+  {
+    "id": "cidade-caminhao-bombeiros",
+    "name": "Caminhao Bombeiros",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-caminhao-bombeiros.glb",
+    "bytes": 61048
+  },
+  {
+    "id": "cidade-caminhao-lixo",
+    "name": "Caminhao Lixo",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-caminhao-lixo.glb",
+    "bytes": 39520
+  },
+  {
+    "id": "cidade-caminhao-pipa",
+    "name": "Caminhao Pipa",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-caminhao-pipa.glb",
+    "bytes": 48280
+  },
+  {
+    "id": "cidade-carro",
+    "name": "Carro",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-carro.glb",
+    "bytes": 28332
+  },
+  {
+    "id": "cidade-carro-eletrico",
+    "name": "Carro Eletrico",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-carro-eletrico.glb",
+    "bytes": 31720
+  },
+  {
+    "id": "cidade-onibus",
+    "name": "Onibus",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-onibus.glb",
+    "bytes": 39956
+  },
+  {
+    "id": "cidade-taxi",
+    "name": "Taxi",
+    "category": "Ô tô & Xe tải",
+    "kit": "kit-cidade",
+    "triangles": 0,
+    "file": "cidade-taxi.glb",
+    "bytes": 33604
+  },
+  {
+    "id": "auto-chery-arrizo-8",
+    "name": "Chery Arrizo 8 290T (2023)",
+    "category": "Ô tô & Xe tải",
+    "kit": "auto-atlas",
+    "triangles": 0,
+    "file": "auto-chery-arrizo-8.glb",
+    "bytes": 3698040
+  },
+  {
+    "id": "auto-bmw-m3-e30",
+    "name": "BMW M3 E30",
+    "category": "Ô tô & Xe tải",
+    "kit": "auto-atlas",
+    "triangles": 0,
+    "file": "auto-bmw-m3-e30.glb",
+    "bytes": 2975260
+  },
+  {
+    "id": "auto-tesla-model-3",
+    "name": "Tesla Model 3 (2018)",
+    "category": "Ô tô & Xe tải",
+    "kit": "auto-atlas",
+    "triangles": 0,
+    "file": "auto-tesla-model-3.glb",
+    "bytes": 2957832
+  },
+  {
+    "id": "kenney-racing-motorcycle",
+    "name": "Racing Motorcycle",
+    "category": "Xe máy & Xe đạp",
+    "kit": "kenney-starter-racing",
+    "triangles": 0,
+    "file": "kenney-racing-motorcycle.glb",
+    "bytes": 97172
+  },
+  {
+    "id": "kenney-racing-truck-green",
+    "name": "Racing Truck Green",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-starter-racing",
+    "triangles": 0,
+    "file": "kenney-racing-truck-green.glb",
+    "bytes": 104228
+  },
+  {
+    "id": "kenney-racing-truck-purple",
+    "name": "Racing Truck Purple",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-starter-racing",
+    "triangles": 0,
+    "file": "kenney-racing-truck-purple.glb",
+    "bytes": 78552
+  },
+  {
+    "id": "kenney-racing-truck-red",
+    "name": "Racing Truck Red",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-starter-racing",
+    "triangles": 0,
+    "file": "kenney-racing-truck-red.glb",
+    "bytes": 92436
+  },
+  {
+    "id": "kenney-racing-truck-yellow",
+    "name": "Racing Truck Yellow",
+    "category": "Ô tô & Xe tải",
+    "kit": "kenney-starter-racing",
+    "triangles": 0,
+    "file": "kenney-racing-truck-yellow.glb",
+    "bytes": 93480
+  },
+  {
+    "id": "khronos-toy-car",
+    "name": "Khronos Toy Car",
+    "category": "Ô tô & Xe tải",
+    "kit": "khronos-samples",
+    "triangles": 0,
+    "file": "khronos-toy-car.glb",
+    "bytes": 5422412
+  },
+  {
+    "id": "khronos-milk-truck",
+    "name": "Cesium Milk Truck",
+    "category": "Ô tô & Xe tải",
+    "kit": "khronos-samples",
+    "triangles": 0,
+    "file": "khronos-milk-truck.glb",
+    "bytes": 369980
+  }
+]

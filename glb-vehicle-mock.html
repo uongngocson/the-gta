@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thư viện Model Phương Tiện (.glb) · Babylon.js Mock</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #071318; color: #e8f5f0; }
+    #renderCanvas { width: 100%; height: 100%; display: block; outline: none; }
+    .hud { position: fixed; top: 14px; left: 14px; bottom: 14px; width: min(360px, calc(100vw - 28px)); background: #0a1c24eb; backdrop-filter: blur(10px); border: 1px solid #6be3b93d; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 20px 60px #0009; }
+    .hud h1 { margin: 4px 0 0; font-size: 16px; color: #8ef0ca; }
+    .hud p { margin: 2px 0 0; font-size: 11.5px; color: #9fc0b5; line-height: 1.4; }
+    .badge { display: inline-block; padding: 2px 7px; border-radius: 4px; background: #58cb9f24; color: #8ef0ca; font-size: 10px; font-weight: 700; }
+    input.search { width: 100%; padding: 8px 10px; border-radius: 6px; border: 1px solid #8fcebf38; background: #ffffff08; color: #eefaf5; font-size: 12px; outline: none; }
+    input.search:focus { border-color: #6be3b9; }
+    .row { display: flex; flex-wrap: wrap; gap: 5px; }
+    button { padding: 6px 9px; border-radius: 6px; border: 1px solid #8fcebf33; background: #102a34; color: #d6efe6; font-size: 11px; font-weight: 600; cursor: pointer; }
+    button:hover { border-color: #6be3b988; }
+    button.active { background: #14634d; border-color: #77dfb9; color: #f0fff9; }
+    .list { flex: 1; min-height: 0; overflow: auto; display: grid; gap: 4px; padding-right: 2px; scrollbar-width: none; }
+    .list::-webkit-scrollbar { display: none; }
+    .item { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; text-align: left; padding: 8px 10px; border-radius: 6px; border: 1px solid transparent; background: #ffffff05; color: #dfefe9; }
+    .item:hover { background: #58cb9f14; }
+    .item.active { background: #14634d66; border-color: #6be3b988; color: #ffffff; }
+    .item small { color: #8eb3a6; font-weight: 400; white-space: nowrap; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #ffffff06; border: 1px solid #96cabc24; border-radius: 8px; padding: 9px; font-size: 11px; flex: none; }
+    .stat strong { display: block; font-size: 12.5px; color: #f4fbf8; margin-top: 2px; }
+    .stat span { color: #8cb0a4; font-size: 10px; }
+    .loading { position: fixed; inset: 0; display: grid; place-items: center; background: #071318b0; font-size: 14px; color: #8ef0ca; pointer-events: none; opacity: 0; transition: opacity .15s; }
+    .loading.show { opacity: 1; }
+  </style>
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+  <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+</head>
+<body>
+  <canvas id="renderCanvas"></canvas>
+
+  <aside class="hud">
+    <div>
+      <span class="badge" id="count-badge">ĐANG TẢI MODEL PHƯƠNG TIỆN</span>
+      <h1 id="main-title">Thư viện Phương Tiện 3D (.glb)</h1>
+      <p>Kéo chuột xoay 360° · Cuộn để zoom. Gồm ô tô, xe máy, xe đạp, công trình, tàu hỏa, tàu thuyền &amp; máy bay.</p>
+    </div>
+
+    <input id="search" class="search" type="search" placeholder="Tìm theo tên, loại xe, bộ kit..." />
+
+    <div class="row" id="filter-cat">
+      <button class="active" data-c="all">Tất cả</button>
+      <button data-c="Ô tô & Xe tải">Ô tô &amp; Tải</button>
+      <button data-c="Xe máy & Xe đạp">Xe máy &amp; Đạp</button>
+      <button data-c="Công trình">Công trình</button>
+      <button data-c="Tàu hỏa">Tàu hỏa</button>
+      <button data-c="Tàu thuyền">Tàu thuyền</button>
+      <button data-c="Máy bay & Vũ trụ">Máy bay</button>
+      <button data-c="Cổ điển & Khác">Khác</button>
+    </div>
+
+    <div class="row" id="nav-btns">
+      <button id="prev-btn">‹ Trước</button>
+      <button id="next-btn">Tiếp ›</button>
+      <span id="cur-label" style="font-size:11px;color:#8ef0ca;align-self:center;margin-left:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:170px;"></span>
+    </div>
+
+    <div class="list" id="model-list"></div>
+
+    <div class="stats">
+      <div class="stat"><span>Dung lượng .glb</span><strong id="st-size">—</strong></div>
+      <div class="stat"><span>Thời gian tải</span><strong id="st-time">—</strong></div>
+      <div class="stat"><span>FPS / Draw Calls</span><strong id="st-perf">—</strong></div>
+      <div class="stat"><span>Vertices / Meshes</span><strong id="st-verts">—</strong></div>
+    </div>
+  </aside>
+
+  <div id="loading" class="loading">Đang tải model phương tiện...</div>
+
+  <script>
+    const canvas = document.getElementById('renderCanvas');
+    const engine = new BABYLON.Engine(canvas, true, { preserveDrawingBuffer: true, stencil: true });
+    const scene = new BABYLON.Scene(engine);
+    scene.clearColor = new BABYLON.Color4(0.03, 0.08, 0.11, 1);
+
+    const camera = new BABYLON.ArcRotateCamera('cam', Math.PI / 3, Math.PI / 2.6, 5.2, new BABYLON.Vector3(0, 0.7, 0), scene);
+    camera.attachControl(canvas, true);
+    camera.wheelPrecision = 30;
+    camera.minZ = 0.05;
+    camera.lowerRadiusLimit = 1.5;
+    camera.upperRadiusLimit = 16;
+
+    const hemi = new BABYLON.HemisphericLight('hemi', new BABYLON.Vector3(0, 1, 0), scene);
+    hemi.intensity = 0.9;
+    const sun = new BABYLON.DirectionalLight('sun', new BABYLON.Vector3(-0.5, -1.2, 0.8), scene);
+    sun.position = new BABYLON.Vector3(5, 10, -5);
+    sun.intensity = 1.35;
+
+    const shadow = new BABYLON.ShadowGenerator(1024, sun);
+    shadow.usePercentageCloserFiltering = true;
+
+    const env = scene.createDefaultEnvironment({
+      createGround: true,
+      groundSize: 24,
+      groundColor: new BABYLON.Color3(0.08, 0.14, 0.17),
+      enableGroundShadow: true,
+      skyboxSize: 60,
+      skyboxColor: new BABYLON.Color3(0.04, 0.10, 0.13),
+    });
+    if (env && env.ground) env.ground.receiveShadows = true;
+
+    let allModels = [];
+    let filtered = [];
+    let currentIndex = 0;
+    let catFilter = 'all';
+    let currentRoot = null;
+
+    function fmtSize(bytes) {
+      return bytes >= 1024 * 1024 ? (bytes / (1024 * 1024)).toFixed(2) + ' MB' : Math.round(bytes / 1024) + ' KB';
+    }
+
+    async function loadModel(item) {
+      const loadingEl = document.getElementById('loading');
+      loadingEl.classList.add('show');
+      if (currentRoot) { currentRoot.dispose(); currentRoot = null; }
+
+      document.getElementById('cur-label').textContent = item.name;
+      document.getElementById('st-size').textContent = fmtSize(item.bytes) + ' (GLB)';
+
+      const t0 = performance.now();
+      const result = await BABYLON.SceneLoader.ImportMeshAsync('', '/models/vehicles-200/', item.file, scene);
+      const elapsed = Math.round(performance.now() - t0);
+      document.getElementById('st-time').textContent = elapsed + ' ms';
+
+      const root = new BABYLON.TransformNode('vehicleRoot', scene);
+      let verts = 0;
+      result.meshes.forEach(m => {
+        if (!m.parent) m.parent = root;
+        m.receiveShadows = true;
+        if (m.getTotalVertices() > 0) {
+          shadow.addShadowCaster(m);
+          verts += m.getTotalVertices();
+        }
+      });
+
+      root.computeWorldMatrix(true);
+      const b1 = root.getHierarchyBoundingVectors(true);
+      const size = b1.max.subtract(b1.min);
+      const maxDim = Math.max(0.01, size.x, size.y, size.z);
+      root.scaling.setAll(3.4 / maxDim);
+
+      root.computeWorldMatrix(true);
+      const b2 = root.getHierarchyBoundingVectors(true);
+      const center = b2.min.add(b2.max).scale(0.5);
+      root.position.x -= center.x;
+      root.position.z -= center.z;
+      root.position.y -= b2.min.y;
+      currentRoot = root;
+
+      camera.target.set(0, Math.max(0.35, (b2.max.y - b2.min.y) * 0.4), 0);
+
+      if (result.animationGroups && result.animationGroups.length) {
+        result.animationGroups[0].start(true);
+      }
+
+      document.getElementById('st-verts').textContent = `${verts.toLocaleString('vi-VN')} · ${result.meshes.length}m`;
+      loadingEl.classList.remove('show');
+      renderList();
+    }
+
+    function applyFilter() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      filtered = allModels.filter(m => {
+        if (catFilter !== 'all' && m.category !== catFilter) return false;
+        if (q && !m.name.toLowerCase().includes(q) && !m.category.toLowerCase().includes(q) && !(m.kit || '').toLowerCase().includes(q)) return false;
+        return true;
+      });
+      document.getElementById('count-badge').textContent = `${filtered.length} / ${allModels.length} MODEL PHƯƠNG TIỆN`;
+      renderList();
+    }
+
+    function renderList() {
+      const box = document.getElementById('model-list');
+      const activeId = filtered[currentIndex]?.id || allModels[currentIndex]?.id;
+      box.innerHTML = '';
+      filtered.forEach((m, idx) => {
+        const btn = document.createElement('button');
+        btn.className = 'item' + (m.id === activeId ? ' active' : '');
+        btn.innerHTML = `<span>${idx + 1}. ${m.name}</span><small>${m.category} · ${fmtSize(m.bytes)}</small>`;
+        btn.onclick = () => { currentIndex = idx; loadModel(m); };
+        box.appendChild(btn);
+      });
+    }
+
+    document.getElementById('search').oninput = applyFilter;
+    document.querySelectorAll('#filter-cat button').forEach(b => {
+      b.onclick = () => {
+        catFilter = b.dataset.c;
+        document.querySelectorAll('#filter-cat button').forEach(x => x.classList.remove('active'));
+        b.classList.add('active');
+        currentIndex = 0;
+        applyFilter();
+        if (filtered[0]) loadModel(filtered[0]);
+      };
+    });
+    document.getElementById('prev-btn').onclick = () => {
+      if (!filtered.length) return;
+      currentIndex = (currentIndex - 1 + filtered.length) % filtered.length;
+      loadModel(filtered[currentIndex]);
+    };
+    document.getElementById('next-btn').onclick = () => {
+      if (!filtered.length) return;
+      currentIndex = (currentIndex + 1) % filtered.length;
+      loadModel(filtered[currentIndex]);
+    };
+
+    let statAcc = 0;
+    engine.runRenderLoop(() => {
+      const draws = engine._drawCalls ? engine._drawCalls.current : 0;
+      scene.render();
+      statAcc += engine.getDeltaTime();
+      if (statAcc > 350) {
+        statAcc = 0;
+        document.getElementById('st-perf').textContent = `${Math.round(engine.getFps())} FPS · ${draws} DC`;
+      }
+    });
+    window.addEventListener('resize', () => engine.resize());
+
+    fetch('/models/vehicles-200/manifest.json')
+      .then(r => r.json())
+      .then(data => {
+        allModels = data;
+        document.getElementById('main-title').textContent = `Thư viện ${data.length} Phương Tiện 3D (.glb)`;
+        document.title = `${data.length} Model Phương Tiện (.glb) · Babylon.js Mock`;
+        applyFilter();
+        if (filtered[0]) loadModel(filtered[0]);
+      });
+  </script>
+</body>
+</html>

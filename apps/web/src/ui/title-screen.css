@@ -1,0 +1,48 @@
+/* Generated key art + transparent wordmark. The home screen does not load the 3D runtime. */
+.title-screen { --ts-cream:var(--game-cream);--ts-gold:var(--game-gold);position:relative;isolation:isolate;width:100%;height:100%;height:100dvh;overflow:hidden;background:var(--game-bg);color:var(--ts-cream); }
+.title-screen-art { position:absolute;inset:0;z-index:-3;display:block;width:100%;height:100%;object-fit:cover;object-position:62% 35%;user-select:none;pointer-events:none; }
+.title-screen-shade { position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(90deg,#10091538,transparent 55%),linear-gradient(0deg,#100915bd,transparent 19%,transparent 83%,#10091538); }
+.title-screen-edition { position:absolute;top:clamp(24px,4.5vh,56px);left:clamp(32px,5vw,96px);display:flex;align-items:center;gap:10px;color:#eee2dbb3;font-size:10px;font-weight:600;letter-spacing:.22em; }
+.title-screen-edition>span { width:17px;height:1px;background:#edbd89; }
+.title-screen-content { position:absolute;left:clamp(32px,5vw,96px);top:50%;width:clamp(340px,34vw,600px);transform:translateY(-47%); }
+.title-screen-logo { width:100%;margin:0;line-height:0;filter:drop-shadow(0 8px 20px #0c041966); }
+.title-screen-logo img { display:block;width:100%;height:auto;user-select:none; }
+.title-screen-logo-fallback { display:block;padding:30px 0;color:var(--game-cream);font-size:clamp(40px,5vw,80px);font-weight:900;font-style:italic;line-height:1; }
+.title-screen-logo-fallback small { display:block;margin-top:16px;font-size:18px;letter-spacing:.25em; }
+.title-screen-menu { width:76%;margin:clamp(28px,5vh,64px) auto 0; }
+.title-screen-play { position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:24px;width:100%;min-height:74px;padding:16px 28px;border:0;background:transparent;color:var(--game-cream);font:italic 900 clamp(22px,2.05vw,36px)/1.1 var(--font);letter-spacing:.045em;filter:drop-shadow(0 3px 12px #d72e5b38);transition:filter .18s,transform .18s; }
+.title-screen-play::before,.title-screen-play::after { content:"";position:absolute;inset:0;z-index:-2;clip-path:polygon(6% 0,94% 0,100% 50%,94% 100%,6% 100%,0 50%); }
+.title-screen-play::before { background:var(--game-button-edge); }
+.title-screen-play::after { inset:2px;z-index:-1;background:var(--game-button-fill);box-shadow:inset 0 0 18px #ffd79835; }
+.title-screen-play>i { width:11px;height:11px;border-top:3px solid #f7d78f;border-right:3px solid #f7d78f;transform:rotate(45deg); }
+.title-screen-play:hover { filter:drop-shadow(0 0 16px #f8ad7666) brightness(1.12);transform:translateX(3px); }
+.title-screen-play:active { transform:translateX(3px) scale(.985); }
+.title-screen-play:focus-visible { outline:2px solid #fff0c5;outline-offset:7px; }
+.title-screen-options { display:flex;align-items:center;justify-content:center;gap:20px;margin-top:23px; }
+.title-screen-options button { min-height:36px;padding:6px 0;border:0;background:none;color:#f1dce0b8;font-size:13px;font-weight:600;letter-spacing:.08em;white-space:nowrap;transition:color .15s; }
+.title-screen-options>span { flex:none;width:1px;height:11px;background:#f1dce038; }
+.title-screen-options button:hover { color:#fff0c5; }
+.title-screen-options button:focus-visible { outline:1px solid #f6cf8c;outline-offset:5px; }
+.title-screen-notice { font-size:12px;line-height:1.5;color:#ffe3ba;text-align:center; }
+.title-screen-footer { position:absolute;right:clamp(32px,5vw,96px);bottom:clamp(23px,3.5vh,42px);left:clamp(32px,5vw,96px);display:flex;align-items:center;justify-content:space-between;gap:24px;color:#e7dbdfb3;font-size:12px;letter-spacing:.16em; }
+.title-screen-footer>span:first-child { display:flex;align-items:center;gap:11px; }
+.title-screen-footer kbd,.title-settings kbd { display:inline-block;padding:3px 6px;border:1px solid #ddc9c564;border-radius:2px;font:9px/1 var(--font);letter-spacing:.04em;color:#f3e7d4; }
+.title-settings { width:min(520px,calc(100vw - 48px));max-height:calc(100dvh - 64px);padding:0;overflow:auto;border:1px solid #f6cf8c55;border-radius:4px;background:var(--game-panel);color:var(--game-cream);box-shadow:0 28px 100px #0008; }
+.title-settings::backdrop { background:#0e0719b8; }
+.title-settings>section { padding:36px; }
+.title-settings-eyebrow { margin:0;color:#d5b797;font-size:10px;letter-spacing:.18em; }
+.title-settings h2 { margin:16px 0 10px;font-size:27px;font-weight:800;letter-spacing:.08em; }
+.title-settings-description { margin:0 0 24px;color:var(--game-muted);font-size:13px;line-height:1.7; }
+.title-settings-row { display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:58px;padding:12px 0;border-top:1px solid #ead6dc18;font-size:14px; }
+.title-settings select { max-width:160px;padding:8px 10px;border:1px solid #e9cf9b40;border-radius:3px;background:var(--game-surface);color:var(--game-cream);font:13px var(--font); }
+.title-settings input { accent-color:var(--game-gold); }
+.title-settings input[type=range] { width:150px; }
+.title-settings input[type=checkbox] { width:17px;height:17px; }
+.title-settings-done { display:flex;align-items:center;justify-content:center;gap:16px;width:100%;margin-top:24px;padding:13px;border:1px solid #f6cf8c77;border-radius:2px;background:#e3a97614;color:var(--game-cream);font-weight:700;font-size:14px;letter-spacing:.1em; }
+.title-settings-done:hover { background:#e3a97625; }
+.title-settings :is(button,input,select):focus-visible { outline:2px solid #edbd89;outline-offset:4px; }
+@media(min-aspect-ratio:21/9) { .title-screen-art { object-position:62% 0%; } .title-screen-content { left:8vw;max-width:600px; } }
+@media(max-aspect-ratio:4/3) { .title-screen-art { object-position:64% center; } .title-screen-shade { background:linear-gradient(90deg,#100915be,transparent 85%),linear-gradient(0deg,#100915bd,transparent 35%); } .title-screen-content { width:clamp(340px,44vw,520px);left:4vw; } }
+@media(max-height:720px) { .title-screen-content { top:48%;width:clamp(300px,31vw,460px); } .title-screen-menu { margin-top:20px; } .title-screen-play { min-height:62px; } .title-screen-options { margin-top:14px; } .title-screen-edition { top:22px; } .title-screen-footer { bottom:20px; } }
+@media(prefers-reduced-motion:reduce) { .title-screen button { transition:none; } .title-screen-play:hover,.title-screen-play:active { transform:none; } }
+@media(forced-colors:active) { .title-screen-play { background:ButtonFace;color:ButtonText;border:2px solid ButtonText; } .title-screen-play::before,.title-screen-play::after { display:none; } }

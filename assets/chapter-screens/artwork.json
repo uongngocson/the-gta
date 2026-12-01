@@ -1,0 +1,43 @@
+{
+    "tool":  "image_gen (built-in)",
+    "mode":  "generate",
+    "assets":  [
+                   {
+                       "key":  "kenh-te",
+                       "prompt":  "Original premium open-world Vietnamese action game key art, hand-painted graphic novel realism, confident ink contours, richly detailed cel shading, dramatic cinematic lighting, sophisticated peach amber highlights with plum and teal shadows. Native 16:9 landscape. No typography, text, logos, interface, borders, watermarks or existing franchise characters. Production-ready illustration, not a screenshot or mockup. District 4 Ho Chi Minh City, a narrow weathered alley opening onto Kenh Te canal, corrugated rooftops, balconies, laundry, electrical wires, warm street lamps, old scooters, distant Bitexco skyline at blue-hour sunset. A charismatic original young Vietnamese male protagonist in casual off-white jacket stands in the RIGHT third with back three quarters, looking toward the canal, city depth to right and center. LEFT 42 percent is quieter shaded house facades with no focal subjects so white menu typography can overlay. Bottom 20 percent quiet dark canal reflection. Wide composition, atmospheric and authentic lived-in neighborhood, grounded everyday beginning, beautiful uncluttered storytelling.",
+                       "source":  "C:\\Users\\chuon\\.codex\\generated_images\\01a226aa-7824-72d1-8333-0ed2d8b98110\\exec-bf003b21-3bc9-4fca-98c2-6abb0d412c67.png",
+                       "outputs":  [
+                                       "kenh-te.webp",
+                                       "kenh-te-1280.webp",
+                                       "kenh-te-560.webp"
+                                   ],
+                       "nativeWidth":  1672,
+                       "nativeHeight":  941
+                   },
+                   {
+                       "key":  "shipper",
+                       "prompt":  "Original premium open-world Vietnamese action game key art, hand-painted graphic novel realism, confident ink contours, richly detailed cel shading, dramatic cinematic lighting, sophisticated peach amber highlights with plum and teal shadows. Native 16:9 landscape. No typography, text, logos, interface, borders, watermarks or existing franchise characters. Production-ready illustration, not a screenshot or mockup. Vietnamese motorcycle courier in forest green delivery jacket and helmet riding a practical urban scooter through a rain-wet Ho Chi Minh City street at early evening, strong silhouette center-right, corner food vendor and shop houses, glowing warm headlamps reflected on asphalt, urban energy, layered believable street detail. No readable signage. Wide cinematic composition with quieter shadowed street on left.",
+                       "source":  "C:\\Users\\chuon\\.codex\\generated_images\\01a226aa-7824-72d1-8333-0ed2d8b98110\\exec-3d2797ef-d51f-4ec9-9e18-1f477f522c30.png",
+                       "outputs":  [
+                                       "shipper.webp",
+                                       "shipper-1280.webp",
+                                       "shipper-560.webp"
+                                   ],
+                       "nativeWidth":  1672,
+                       "nativeHeight":  941
+                   },
+                   {
+                       "key":  "prison",
+                       "prompt":  "Original premium open-world Vietnamese action game key art, hand-painted graphic novel realism, confident ink contours, richly detailed cel shading, dramatic cinematic lighting, sophisticated peach amber highlights with plum and teal shadows. Native 16:9 landscape. No typography, text, logos, interface, borders, watermarks or existing franchise characters. Production-ready illustration, not a screenshot or mockup. Restrained dramatic Vietnamese life-simulation chapter artwork. Original adult Vietnamese man with short hair wearing simple blue-gray institutional clothing, no number or writing, standing in the RIGHT third of a quiet concrete prison courtyard, looking thoughtfully toward a shaft of warm sunrise light through a barred corridor. Potted green plant, worn pale walls, long shadows, hopeful dignified atmosphere, no weapons or violence, left half quiet architectural space.",
+                       "source":  "C:\\Users\\chuon\\.codex\\generated_images\\01a226aa-7824-72d1-8333-0ed2d8b98110\\exec-f6e212ab-683a-4f10-be18-b3dd60c80308.png",
+                       "outputs":  [
+                                       "prison.webp",
+                                       "prison-1280.webp",
+                                       "prison-560.webp"
+                                   ],
+                       "nativeWidth":  1672,
+                       "nativeHeight":  941
+                   }
+               ],
+    "outputDirectory":  "apps/web/public/assets/chapters"
+}

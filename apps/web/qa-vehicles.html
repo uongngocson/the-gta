@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>QA xe đã tối ưu</title>
+  <style>html,body{margin:0;height:100%;background:#20242a;color:#eee;font:12px system-ui}canvas{width:100%;height:100%;display:block}#info{position:fixed;left:8px;top:8px}</style>
+</head>
+<body>
+  <canvas id="c"></canvas><div id="info">Mũi tên đỏ = hướng +Z (đầu xe phải trùng mũi tên)</div>
+  <script type="module">
+    import { Engine, Scene, ArcRotateCamera, HemisphericLight, DirectionalLight, Vector3, MeshBuilder, StandardMaterial, Color3, SceneLoader, DynamicTexture } from '@babylonjs/core';
+    import '@babylonjs/loaders/glTF';
+    import { configureDecoders } from '@vn/engine';
+    configureDecoders();
+    const canvas = document.getElementById('c'), engine = new Engine(canvas, true), scene = new Scene(engine);
+    scene.clearColor.set(.13, .14, .16, 1);
+    const cam = new ArcRotateCamera('c', -Math.PI / 2, 0.75, 60, new Vector3(0, 0, 0), scene); cam.attachControl(canvas, true);
+    new HemisphericLight('h', new Vector3(0, 1, 0), scene).intensity = .8; new DirectionalLight('d', new Vector3(-.3, -1, .4), scene).intensity = 1.2;
+    const idx = await (await fetch('/assets/optimized/index.json')).json();
+    const list = [...idx.vehicles, ...idx.scooters], cols = 8, red = new StandardMaterial('r', scene); red.emissiveColor = new Color3(1, .1, .1); red.disableLighting = true;
+    let i = 0;
+    for (const v of list) {
+      const x = (i % cols - cols / 2) * 7, z = -Math.floor(i / cols) * 16; i++;
+      const r = await SceneLoader.ImportMeshAsync('', '/assets/optimized/', v.file, scene);
+      r.meshes[0].position.set(x, 0, z);
+      const arrow = MeshBuilder.CreateCylinder('a', { height: 2.5, diameterTop: 0, diameterBottom: .5 }, scene);
+      arrow.rotation.x = Math.PI / 2; arrow.position.set(x, .1, z + (v.size?.[2] ?? 4) / 2 + 1.6); arrow.material = red;
+      const label = MeshBuilder.CreatePlane('l', { width: 6, height: .8 }, scene), dt = new DynamicTexture('t', { width: 512, height: 64 }, scene);
+      dt.drawText(v.id, 4, 44, 'bold 28px sans-serif', '#fff', '#0008', true); const lm = new StandardMaterial('lm', scene); lm.diffuseTexture = dt; lm.emissiveColor = Color3.White(); label.material = lm;
+      label.rotation.x = Math.PI / 2; label.position.set(x, .05, z - (v.size?.[2] ?? 4) / 2 - 1.2);
+    }
+    const spots = []; let k = 0;
+    for (const v of list) spots.push({ x: (k % cols - cols / 2) * 7, z: -Math.floor(k++ / cols) * 16, len: v.size?.[2] ?? 4 });
+    window.__qa = { count: list.length, focus(i) { const s = spots[i]; cam.target.set(s.x, 1, s.z); cam.alpha = 0; cam.beta = 1.35; cam.radius = Math.max(7, s.len * 1.25); } };
+    document.body.dataset.ready = '1';
+    engine.runRenderLoop(() => scene.render()); addEventListener('resize', () => engine.resize());
+  </script>
+</body>
+</html>
